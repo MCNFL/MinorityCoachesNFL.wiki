@@ -2,7 +2,6 @@ Welcome to the MinorityCoachesNFL wiki!
 
 
 #### Introduction
-(https://github.com/MCNFL/MinorityCoachesNFL/wiki)
 
 ### Sport and Culture
 #### [Lack of Minority Coaches in the NFL](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Sport-and-Culture)
