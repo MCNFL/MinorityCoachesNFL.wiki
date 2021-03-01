@@ -5,12 +5,14 @@ Welcome to the MinorityCoachesNFL wiki!
 (https://github.com/MCNFL/MinorityCoachesNFL/wiki)
 
 ### Sport and Culture
-#### [Lack of Minority Coaches in the NFL](https://github.com/MCNFL/MinorityCoachesNFL/wiki/sportandculture)
+#### [Lack of Minority Coaches in the NFL](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Sport-and-Culture)
 ***
-### Perspective Taking
+### [Perspective Taking]
+(https://github.com/MCNFL/MinorityCoachesNFL/wiki/Perspective-Taking)
 ***
 ### Storytelling
-#### [Ideation](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Ideation-and-Concept)
+(https://github.com/MCNFL/MinorityCoachesNFL/wiki/Storytelling)
+#### [Ideation](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Ideation-and-Concept)
 #### Elevator Pitch
 #### Design Process
 #### Pre-visualisations and Prototypes
