@@ -12,7 +12,9 @@ Welcome to the MinorityCoachesNFL wiki!
 ***
 ### Storytelling
 (https://github.com/MCNFL/MinorityCoachesNFL/wiki/Storytelling)
+***
 #### [Ideation](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Ideation-and-Concept)
+***
 #### Elevator Pitch
 #### Design Process
 #### Pre-visualisations and Prototypes
@@ -21,5 +23,7 @@ Welcome to the MinorityCoachesNFL wiki!
 ### Collaboration
 #### Project Diary
 #### Meeting Notes
-#### Group Charter***#### Product Handover Notes
+#### Group Charter
+***
+#### Product Handover Notes
 
