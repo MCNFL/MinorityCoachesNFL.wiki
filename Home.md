@@ -1,6 +1,6 @@
 Welcome to the MinorityCoachesNFL wiki!
 
-by Aayusha Agarwal, Peyton Moffatt, Aditya Sharma, and Kayla Levine
+by Aayushya Agarwal, Peyton Moffatt, Aditya Sharma, and Kayla Levine
 
 ## Elevator Pitch
 
