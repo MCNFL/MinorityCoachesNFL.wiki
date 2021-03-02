@@ -5,12 +5,16 @@ The sport controversy our project is focusing on is the lack of minority coaches
 ### Role of Culture
 
 Culture has a prominent role in this controversy, prominently in the eyes of the owners. Since the owners ultimately make the final decisions regarding front office and coaching hires, their viewpoints are often reflected upon which candidates a team considers, and ultimately hires for a head coaching vacancy. Currently, there are only two owners of the color in the entire NFL. 
+[NFL/NBA/MLB Owner Diversity](https://money.cnn.com/2018/05/18/news/nfl-nba-mlb-owners-diversity/index.html)
 
-Culture thus suggests that since there are a lack of minority representation in the higher ranks of these NFL teams, many “old-school” and discriminatory biases will be reflected upon these decisions. The other noteworthy idea of culture is that NFL has less fans from minorities than the NBA, a league where there is better representation of minority individuals in prominent coaching positions. As a fanbase, nearly 1 in 5 fans will identify as black and another 1 in 5 hispanic. This is significantly less diverse than the fanbase of the NBA. As a result of the less diverse fanbase, it can be assumed that much of the NFL’s fanbase have similar views on the world. This lack of diversity ultimately does not help to challenge this vast discrepancy that exists. 
+Culture thus suggests that since there are a lack of minority representation in the higher ranks of these NFL teams, many “old-school” and discriminatory biases will be reflected upon these decisions. The other noteworthy idea of culture is that NFL has less fans from minorities than the NBA, a league where there is better representation of minority individuals in prominent coaching positions. As a fanbase, nearly 1 in 5 fans will identify as black and another 1 in 5 Hispanic. This is significantly less diverse than the fanbase of the NBA. As a result of the less diverse fanbase, it can be assumed that much of the NFL’s fanbase have similar views on the world. This lack of diversity ultimately does not help to challenge this vast discrepancy that exists. 
 
 ### Socio-political Culture
 
 About socio-political culture, this controversy reveals that many NFL owners do not place enough emphasis in creating a team that represent the wants and needs of a progressive society and the players, in which many come from minority backgrounds. This is frustrating to both minority coaches, who are always held back because of circumstances they have no control over, and players who do not get the representation they deserve in the higher positions within an organization.  
+
+### Stakeholder Viewpoints
+
 
 ### Different Perspectives
 There are a few different individuals who can be considered stakeholders in this controversy: the marginalized assistant coach, the head coach that is hired, the owner or an organization, the players within a team, and the fans. 
