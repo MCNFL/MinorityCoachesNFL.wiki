@@ -32,6 +32,8 @@ The newly hired head coach might feel uncomfortable. It is genuinely not his fau
 
 #### Fans
 ![Paul Spinelli/AP Photo](https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2012%2F0203%2Fespnw_a_giantfans_sy_576.jpg&w=576&h=324&scale=crop&cquality=80&location=origin&format=jpg)
+
+
 The fans might be conflicted regarding this issue. Many “old-school” NFL fans who are not as progressive, would believe there are certain, specific gender and race roles that exist in a NFL organization. For instance, a female being a head coach would never work out because the players would never listen to them; or, a person of color would never be as qualified or successful as a Caucasian male coach. These assumptions are what ultimately reflected upon a NFL owner, who is hesitant to break conventionality and hire an individual from a minority background.
 On the other hand, the more progressive and educated NFL fans clearly see a bias and inequality among many NFL organizations. Many NFL fans come from these minority backgrounds. In fact, nearly 40% of the NFL’s fans are female and thus it is frustrating that their perspectives and voices are not reflected upon their favorite team’s hiring practices. These individuals are frustrated that organizations do not break out of conventional stereotypes and continue to make the same mistakes yearly.
 [Female NFL Fans](https://fisherpub.sjfc.edu/cgi/viewcontent.cgi?article=1060&context=sport_undergrad#:~:text=40%20percent%20of%20NFL%20fans,percent%20(Waller%2C%202013))
