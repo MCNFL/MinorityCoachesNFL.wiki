@@ -4,7 +4,8 @@
 The story arc is going to focus on a minority assistant coach who continuously doesn’t get a head coaching job while less qualified coaches get the jobs. They will be shown having to continue to remain focused at their assistant position, even though these inequitable practices occur around them. 
 
 ### Purpose
-The purpose of the VR experience is to demonstrate what minority NFL coaches need to endure on a daily basis, whether it is through inequitable hiring processes to having to remain focused on their current job, while all of these external factors occur. We hope to break assumptions many NFL owners and fans have on society (gender roles and race) and hire people of minority backgrounds. 
+The purpose of the VR experience is to demonstrate what minority NFL coaches need to endure on a daily basis, whether it is through inequitable hiring processes to having to remain focused on their current job, while all of these external factors occur. We hope to break assumptions many NFL owners and fans have on society (gender roles and race) and hire people of minority backgrounds.
+![Steve Nehf/The Denver Post](https://www.denverpost.com/wp-content/uploads/2017/07/broncos_training_0191.jpg?w=1046) 
 
 ### Take Away Message
 
