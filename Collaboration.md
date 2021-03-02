@@ -31,3 +31,27 @@ We will need to be both efficient and collaborative. More importantly, we must t
 
 ### Resources
 * Our group will most likely need to reference mostly towards the Canvas site and Google doc. This is because we will do all of our research and brainstorming in a shared Google doc which we will then translate towards our Github site. We also will refer to the Canvas site, especially the outline of the staging post assignment, where we can see what is required of us to complete. 
+
+## Notes
+The following is a recreation of our brainstorming process notes.
+*****
+_Brainstorm:_
+
+_Currently, there is a great discrepancy between the number of caucaisan coaches in the NFL and minority coaches. At times, it seems as though the hiring process for minority coaches is vastly different and much more challenging than that for a caucasion coach. As a result, many talented and capable minority coaches are left without a chance to prove their capabilities._
+
+_A recent effort made by the NFL to incentive organizations to hire more individuals from minority backgrounds for coaching and front office positions is the Rooney Rule. Initially the rule merely advocated that teams were required to interview with ethnnic-minority candidates for vacant head coach positions. However, after seeing that many of these minority coach candidates were rarely obtaining the job, the NFL made a revision this past year. Now, to incentivize teams to not only interview ethnic-minortity candidates but to also hire them, the NFL is awarding draft picks for organizations that make these hires. These draft picks are compensatory picks that are reserved in the NFL draft and are usually third-round picks._
+
+_While the NFL should not be in the position where ethnic-minority coaching candidates are unproportionally not obtaining chances to prove their capabilities of coaching in the NFL, it is promising to see the commissioner Roger Goodell take steps to alleviate the vast discrepancy that currently exists. In saying this, however, the Rooney Rule essentially objectives these ethnic-minority coaches, demonstrating that their worth and value on a team is merely the same as a third-round pick._
+
+
+_Rooney Rule:_
+_Incentivizes NFl teams to hire people of minority backgrounds_
+_For draft picks_
+
+_The NFL does a fair enough job with promoting diversity. The league is starting to become a lot more diverse with the coaching selections, player treatment, referee selections, etc. However this doesn’t mean that the NFL is 100% perfect though._
+
+
+_70% of NFL players are black, but less than 35% of assistant coaches and 6% of head coaches._
+
+_There are a total of eight female coaches in the NFL out of 512 coaches. That means that 1.5% of the coaches are female. There are no female head coaches._
+*****
