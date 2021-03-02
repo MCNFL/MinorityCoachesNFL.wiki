@@ -20,6 +20,12 @@ Our story is about a minority assistant coach who gets passed on for head coachi
 ### Audience
 ***
 ## [Storytelling](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Storytelling)
+### Story Arc
+### Purpose
+### Take Away Message
+### Captivation
+### Uniqueness
+### Dominant/Counter Narrative
 ***
 ## [Collaboration](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Collaboration)
 ### Meeting Notes
