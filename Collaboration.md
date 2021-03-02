@@ -9,7 +9,7 @@ We will need to be both efficient and collaborative. More importantly, we must t
 * **Name:** Aditya Sharma; **Strengths:** Works efficiently; **Goals for Project:** Work collaboratively
 * **Name:** Aayushya Agarwal; **Strengths:** Efficient, collaborative; **Goals for Project:** Work efficiently, have specific roles
 
-### Communication Norms:
+### Communication Norms
 * We are going to communicate daily on what we are going to do each day and what everyone is responsible for. Everyone in the group should always be aware of the roles of each member. There should not be any confusion or doubt regarding contributions of other group members. 
 * Our means for communication is mainly GroupMe.
 * The expected response time should be a few hours. It might be helpful to specifically direct a message to a certain group member if needed. Another group member should be willing to respond if no one else is responding to establish clear communication among the group. 
