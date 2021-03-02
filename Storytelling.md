@@ -1,3 +1,4 @@
+![NextVR](https://icdn2.digitaltrends.com/image/digitaltrends/nextvr_il2-v2-768x768.jpg)
 ### Story Arc
 
 The story arc is going to focus on a minority assistant coach who continuously doesn’t get a head coaching job while less qualified coaches get the jobs. They will be shown having to continue to remain focused at their assistant position, even though these inequitable practices occur around them. 
