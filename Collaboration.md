@@ -56,6 +56,7 @@ _70% of NFL players are black, but less than 35% of assistant coaches and 6% of 
 _There are a total of eight female coaches in the NFL out of 512 coaches. That means that 1.5% of the coaches are female. There are no female head coaches._
 *****
 We started each putting together our own ideas onto the document, and then we discussed what approach we would take. The brainstorming process really helped us get all of our thoughts and feelings out there so we could come up with a plan that we all like and we all agreed with.
+At first we were stuck on what to choose, but the brainstorming helped up to see the marginalization that exists within the hiring process. We were trying to tackle all of the different possible viewpoints regarding the issue, but we ended up wanting our audience to be able to empathize with the individual affected.
 
 ## Division of Labor
 The labor was split up into two different parts, answering the questions/research and putting together the GitHub site. Aayushya and Kayla were the main contributors to the questions and research, while Peyton and Aditya put together the GitHub site along with the images/videos.
