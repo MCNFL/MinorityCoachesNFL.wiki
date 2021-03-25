@@ -7,20 +7,20 @@ by Aayushya Agarwal, Peyton Moffatt, Aditya Sharma, and Kayla Levine
 Our story is about a minority assistant coach who gets passed on for head coaching vacancies while they watch other, maybe less qualified, assistant coaches get the jobs. Our story is for anyone who is willing to learn about what it’s like to be a minority coach in the NFL. We want the audience to have more of an open mind after viewing our experience and break out of assumptions they have regarding specific demographics. 
 
 
-## [Sport and Culture](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Sport-and-Culture)
+## [Sport and Culture SP1](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Sport-and-Culture)
 ### Focus
 ### Role of Culture
 ### Socio-political Culture
 ### Different Perspectives
 ***
-## [Perspective Taking](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Perspective-Taking)
+## [Perspective Taking SP1](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Perspective-Taking)
 ### Sides of the Story
 ### Emphasis from Each Side
 ### Perspective of Focus
 #### Significance
 ### Audience
 ***
-## [Storytelling](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Storytelling)
+## [Storytelling SP1](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Storytelling)
 ### Story Arc
 ### Purpose
 ### Take Away Message
@@ -28,17 +28,17 @@ Our story is about a minority assistant coach who gets passed on for head coachi
 ### Uniqueness
 ### Dominant/Counter Narrative
 ***
-## [Storyboard](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Storyboard)
+## [Storyboard SP2](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Storyboard)
 ### Storyboard Ideas
 ### Storyboard #1
 ### Storyboard #2
 ### Competitive Audit
 ***
-## [Collaboration\Teamwork](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Collaboration%5CTeamwork)
+## [Collaboration/Teamwork SP2](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Collaboration%5CTeamwork)
 ### Meeting Notes
 ### Team Charter
 ***
-## [Feedback](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Feedback)
+## [Feedback SP2](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Feedback)
 ### Feedback Table
 ***
 ## Product Handover Notes
