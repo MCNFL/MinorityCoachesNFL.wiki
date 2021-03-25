@@ -59,22 +59,88 @@ Put everything on the website and adding photos and videos (storyboard too)
 
 
 
+## Staging Post 1 Debrief
+
+### What Went Well
+
+* We got the work done before the due date, and did it well. We also separated the work load pretty well.
+
+* Work well as a team and make sure to remind ourselves of the positives from our first stage to ensure we carryover these things into Staging Post 2.
+
+* This influences our approach to Staging Post 2by us knowing what to continue to do. We can even improve on the things that worked and we did well to make them even better.
+
+* We added onto the team charter later into staging post 1 that specified aspects regarding respecting one another, and meeting deadlines. These can be implemented throughout the semester. 
+
+
+### What Didn't Go Well
+
+* We had some trouble communicating, but it worked out in the end.
+
+* We did not set up smaller deadlines during the staging post assignment, so our group often did large amounts of work in shorter periods of time. 
+
+* We started later than we should have, so we were kind of rushing to complete things a day or two before the due date.
+
+* There was unclear communication. In other words, we should have faster responses when communicating. 
+
+* Some lack of communication at first led to not knowing what each person should complete
+
+* We should be more transparent with one another and explicitly state our goals from both these assignments and class. In other words, how much time each of us is willing to spend, or the grade we ultimately want from this class. 
+
+* We didn’t really set concrete goals of when to do things and who was going to do them which may have been helpful
+
+* We didn’t organize meeting times with the four of us that could have helped clear the lack of communication we had. 
+
+* I think we need to set goals for when we want each specific task to be completed
+
+* We should also create penalties/consequences if deadlines or meeting times are missed
+
+* We will adjust our charter to reflect when we want things completed and we will communicate in a more effective way by setting up times to meet 
+
+
+### What We Will Take to Staging Post 2
+
+* When we were communicating effectively and telling each other what we were doing
+
+* When all four of our group members were on the same page and communicating together
+
+* When our group said they had certain assignments due and could not spend time on a particular day
+
+* By setting up meeting times on zoom so that we can all be present and on the same page
+
+* Establishing ahead of time certain deadlines for other classes, or merely being more transparent by mentioning our goals and other responsibilities. 
+
+* Set deadlines for certain things throughout the period so we can have progress made through the whole time
+
+* Start working on the project earlier so that we don’t have to worry as much about communication as there will be more time for people to respond
+
+* Be more clear and open with one another and make sure that everyone knows their role and responsibilities. 
+
+* Set up multiple meetings over time and have set goals for each of those meetings of what we want finished prior.
+
+* Create weekly deadlines so that we manage our pace better and everyone is keeping up with their respective responsibilities. 
+
+* I think that we did a good job with balancing out the workload for each team member so I think that we should replicate this. We need to assign things to each person and make sure that each person has the same amount of work as the others. 
+
+* While we communicated towards the end, we should continue to communicate as a group from the beginning of each staging post. 
+
+
+
 ## Notes
 The following is a recreation of our brainstorming process notes.
 *****
 
 ### Staging Post 1 Research:
 
-Currently, there is a great discrepancy between the number of caucaisan coaches in the NFL and minority coaches. At times, it seems as though the hiring process for minority coaches is vastly different and much more challenging than that for a caucasion coach. As a result, many talented and capable minority coaches are left without a chance to prove their capabilities.
+Currently, there is a great discrepancy between the number of Caucaisan coaches in the NFL and minority coaches. At times, it seems as though the hiring process for minority coaches is vastly different and much more challenging than that for a Caucasian coach. As a result, many talented and capable minority coaches are left without a chance to prove their capabilities.
 
-A recent effort made by the NFL to incentive organizations to hire more individuals from minority backgrounds for coaching and front office positions is the Rooney Rule. Initially the rule merely advocated that teams were required to interview with ethnnic-minority candidates for vacant head coach positions. However, after seeing that many of these minority coach candidates were rarely obtaining the job, the NFL made a revision this past year. Now, to incentivize teams to not only interview ethnic-minortity candidates but to also hire them, the NFL is awarding draft picks for organizations that make these hires. These draft picks are compensatory picks that are reserved in the NFL draft and are usually third-round picks.
+A recent effort made by the NFL to incentive organizations to hire more individuals from minority backgrounds for coaching and front office positions is the Rooney Rule. Initially the rule merely advocated that teams were required to interview with ethnic-minority candidates for vacant head coach positions. However, after seeing that many of these minority coach candidates were rarely obtaining the job, the NFL made a revision this past year. Now, to incentivize teams to not only interview ethnic-minortity candidates but to also hire them, the NFL is awarding draft picks for organizations that make these hires. These draft picks are compensatory picks that are reserved in the NFL draft and are usually third-round picks.
 
-While the NFL should not be in the position where ethnic-minority coaching candidates are unproportionally not obtaining chances to prove their capabilities of coaching in the NFL, it is promising to see the commissioner Roger Goodell take steps to alleviate the vast discrepancy that currently exists. In saying this, however, the Rooney Rule essentially objectives these ethnic-minority coaches, demonstrating that their worth and value on a team is merely the same as a third-round pick.
+While the NFL should not be in the position where ethnic-minority coaching candidates are disproportionally not obtaining chances to prove their capabilities of coaching in the NFL, it is promising to see the commissioner Roger Goodell take steps to alleviate the vast discrepancy that currently exists. In saying this, however, the Rooney Rule essentially objectives these ethnic-minority coaches, demonstrating that their worth and value on a team is merely the same as a third-round pick.
 
 
 Rooney Rule:
-Incentivizes NFl teams to hire people of minority backgrounds
-For draft picks_
+Incentivizes NFL teams to hire people of minority backgrounds
+For draft picks
 
 The NFL does a fair enough job with promoting diversity. The league is starting to become a lot more diverse with the coaching selections, player treatment, referee selections, etc. However this doesn’t mean that the NFL is 100% perfect though.
 
