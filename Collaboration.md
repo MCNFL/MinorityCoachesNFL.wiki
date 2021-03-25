@@ -8,7 +8,7 @@ We will need to be both efficient and collaborative. More importantly, we must t
 Get things done in a timely manner, using deadlines and holding each other accountable
 * **Name:** Kayla Levine; **Strengths:** Good at research, creative, hard worker; **Goals for Project:** 
 Want to finish parts of the project at specific earlier deadlines
-* **Name:** Aditya Sharma; **Strengths:** Can use GitHub well, good with technology, takes advice well, can compromise easily
+* **Name:** Aditya Sharma; **Strengths:** Can use GitHub well, good with technology and audio/visuals, takes advice well, can compromise easily
  **Goals for Project:** 
 Front Load work so that the last couple of days before the staging post is due are not stressful
 * **Name:** Aayushya Agarwal; **Strengths:** 
