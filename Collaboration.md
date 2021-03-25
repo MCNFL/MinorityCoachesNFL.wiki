@@ -124,6 +124,30 @@ Put everything on the website and adding photos and videos (storyboard too)
 * While we communicated towards the end, we should continue to communicate as a group from the beginning of each staging post. 
 
 
+### SWOT Analysis
+
+**Strengths**: 
+
+We created roles for each of our group members and used the layered approach to ensure our work would be checked over multiple times by different people. 
+
+
+
+**Weaknesses**: 
+
+We had some trouble with communication and we waited too long to complete the project which made communication even more imperative, but because we didn’t have great communication, it made the project more stressful and harder to complete 
+
+
+**Opportunities**: 
+
+We should be more transparent with each other and explicitly state our other responsibilities and objectives from this class along with creating smaller deadlines within the 3 week period to ensure everyone is keeping up with their work. 
+
+
+**Threats**:
+
+We can be a threat to ourselves. We can stand in our own way by not getting things done or having poor communication of aspects of the project.
+
+
+
 
 ## Notes
 The following is a recreation of our brainstorming process notes.
