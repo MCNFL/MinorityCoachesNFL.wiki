@@ -25,7 +25,7 @@ The deliberation continues, but the result is the white assistant coach getting 
 ![Storyboard 1.1](https://i.imgur.com/T2xlW6q.png)
 ![Storyboard 1.2](https://i.imgur.com/hD8wUZZ.png)
 ![Storyboard 1.3](https://i.imgur.com/Y8RaL5A.png)
-![Storyboard 1.4](https://i.imgur.com/tm0l8PR.png)
+![Storyboard 1.4](https://i.imgur.com/aVwCOur.png)
 ![Storyboard 1.5](https://i.imgur.com/f1DiZEI.png)
 ![Storyboard 1.6](https://i.imgur.com/xk6YhNI.png)
 ![Storyboard 1.7](https://i.imgur.com/utPTzz6.png)
