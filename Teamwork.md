@@ -228,7 +228,8 @@ We started each putting together our own ideas onto the document, and then we di
 At first we were stuck on what to choose, but the brainstorming helped up to see the marginalization that exists within the hiring process. We were trying to tackle all of the different possible viewpoints regarding the issue, but we ended up wanting our audience to be able to empathize with the individual affected.
 
 ## Division of Labor
-The labor was split up into two different parts, answering the questions/research and putting together the GitHub site. Aayushya and Kayla were the main contributors to the questions and research, while Peyton and Aditya put together the GitHub site along with the images/videos.
+The labor was split up into two different parts, answering the questions/research and putting together the GitHub site. Aayushya and Kayla were the main contributors to creating the storyboards in terms of scripts and sketches. Peyton helped create the site and did the feedback section, while Aditya worked on the teamwork section and helped to incorporate technology into the storyboards. 
+
 
 ## Improvements
 There are definitely some things we can improve on for next time. For starters, getting together a good schedule and really sticking to it would be an excellent way to keep us on task and focused on our goal. Also meeting more often on Zoom will be a great way for us to get together and discuss important elements of the project. We are going to take all feedback into consideration when moving forward as well.
