@@ -83,7 +83,16 @@ The dad leaves the room after giving his daughter a smile, pride showing on ever
 ### Storyboard
 ![Storyboard 2.1](https://i.imgur.com/7rUhQJP.png)
 ![Storyboard 2.2](https://i.imgur.com/egsd325.png)
-
+![Storyboard 2.3](https://i.imgur.com/UfqfGnB.png)
+![Storyboard 2.4](https://i.imgur.com/4A9PT8A.png)
+![Storyboard 2.5](https://i.imgur.com/PImCdnc.png)
+![Storyboard 2.6](https://i.imgur.com/4jqyMxl.png)
+![Storyboard 2.7](https://i.imgur.com/DG9BYp6.png)
+![Storyboard 2.8](https://i.imgur.com/GxB8rTn.png)
+![Storyboard 2.9](https://i.imgur.com/winVumq.png)
+![Storyboard 2.10](https://i.imgur.com/Nd7vbjO.png)
+![Storyboard 2.11](https://i.imgur.com/wJHs2Hw.png)
+![Storyboard 2.12](https://i.imgur.com/Tew20CV.png)
 
 ### Explanation
 This storyboard also includes a variety of perspectives. In this case, however, the story is in terms of the personal side of Coach Thompson. This, therefore, includes himself, who is shown in a much different mood than the first storyboard. This time Coach Thompson is at home and becomes quite disappointed and frustrated upon hearing the news of not receiving a head coaching position once again. However, in this storyboard, we see the more personal side of Coach Thompson, one that is not all about high achieving resumes and accolades. We see his disappointment rapidly evolve as he pushes his disappointment aside in order to become a role model for his daughter, supporting her own personal dreams. Next, we have the perspective of Coach Thompson’s daughter, Cami. Cami is a girl who loves to play football and wants to ultimately play football professionally one day and eventually become a coach. She is the only girl on her football team and aspires to continue to prove people wrong. In this storyboard, she takes the news very badly and begins to feel a sense of hopelessness and frustration that her own personal dreams are shattered. She feels this way because she thinks that if her dad is not able to achieve his dream of being a head coach as a minority male, then she will have no chance as a minority female. She goes to extreme lengths to quit football and thinks about taking up more stereotypical female hobbies and activities. She ultimately learns that her father has not given up and will continue to persevere. She realizes that she cannot let individuals who discriminate win and uses a football metaphor to continue persevering. The last perspective we see is Coach Thompson’s wife, Mrs. Thompson, who remains calm throughout the entire story. She is a part of many critical moments in the story and serves as a person that Coach Thompson can gather his thoughts with and get himself in check. She calms down her husband and appears very rational and upbeat throughout the entire evening. We don’t really get to see how this is all affecting her, but she appears to be the rock in the family.
