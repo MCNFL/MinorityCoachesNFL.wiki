@@ -34,7 +34,7 @@ Our story is about a minority assistant coach who gets passed on for head coachi
 ### Storyboard #2
 ### Competitive Audit
 ***
-## [Collaboration/Teamwork SP2](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Collaboration%5CTeamwork)
+## [Collaboration and Teamwork SP2](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Collaboration-and-Teamwork-SP2)
 ### Meeting Notes
 ### Team Charter
 ***
