@@ -6,7 +6,7 @@ We will need to be both efficient and collaborative. More importantly, we must t
 ### Individual Goals and Strengths
 * **Name:** Peyton Moffatt; **Strengths:** Willing to listen to what someone else wants/tells me to do, hardworking; **Goals for Project:** 
 Get things done in a timely manner, using deadlines and holding each other accountable
-* **Name:** Kayla Levine; **Strengths:** Good at research, creative, hard worker; **Goals for Project:** 
+* **Name:** Kayla Levine; **Strengths:** Good at research, creative, hard worker, collaborative and can listen to others; **Goals for Project:** 
 Want to finish parts of the project at specific earlier deadlines
 * **Name:** Aditya Sharma; **Strengths:** Can use GitHub well, good with technology and audio/visuals, takes advice well, can compromise easily
  **Goals for Project:** 
