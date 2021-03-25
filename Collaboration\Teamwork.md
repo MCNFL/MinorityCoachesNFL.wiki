@@ -214,13 +214,13 @@ Early in the NFL, black players were not allowed to be quarterbacks because they
 Most articles that discuss why black assistant coaches rarely get promoted look like they are trying to come up with excuses on behalf of the team’s front office instead of addressing the actual underlying racism front on. 
 The name of an article that discusses this trend in the NFL is titled “Worst-kept secret among black NFL coaches is…” This highlights two issues. First is victim blaming, where the lack of promotions is pushed on the employee, not the employer despite the inequality. Second, it makes it seem like the black NFL coaches are creating a big fuss by complaining about the discrimination, further downplaying the issue. 
  
+ [The Worst Kept Secret Among Black NFL Coaches is ...](https://www.denverpost.com/2017/09/11/nfl-black-coaches/)
  
  
  
  
-Worst-kept secret among black NFL coaches is…
- 
-(Peyton) 3-9-21
+**(Peyton) 3-9-21**
+
 Roger Goodell was disappointed that there were only 2 minority head coaching hires this offseason (2021), bringing the total up to a measly 5 total minority head coaches in the NFL. According to Goodell, the NFL spends a lot of time with teams on the topic of diversity in their hiring processes. They don’t only focus on head coaches, but diversity at every coaching level is important to them. 16% of head coaches are minorities, while a large 70% of the players are minorities. Goodell will talk with candidates and teams to see what went wrong in the hiring processes for the minority candidates who didn’t receive jobs, just making sure the whole process was natural. Two major, great minority candidates, Eric Bienemy and Todd Bowles, did not receive jobs, despite both being very successful coordinators who many think would fit well as a head coach. Players seem a little frustrated that despite the Rooney Rule being in place, there doesn’t seem to be much change compared to before the rule was implemented. On the bright side though, 3 of the new general manager hires were minorities, so there is some progress outside of the head coaching position.
 (https://www.espn.com/nfl/story/_/id/30835175/nfl-roger-goodell-two-minority-head-coach-hirings-expected)
 *****
