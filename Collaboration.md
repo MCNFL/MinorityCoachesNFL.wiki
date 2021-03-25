@@ -59,7 +59,7 @@ Put everything on the website and adding photos and videos (storyboard too)
 
 
 
-## Staging Post 1 Debrief
+## Staging Post 1 De-brief
 
 ### What Went Well
 
