@@ -20,7 +20,7 @@ Our story is about a minority assistant coach who gets passed on for head coachi
 #### Significance
 ### Audience
 ***
-## [Storytelling SP1](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Storytelling)
+## [Storytelling SP1](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Storytelling-SP1)
 ### Story Arc
 ### Purpose
 ### Take Away Message
@@ -28,7 +28,7 @@ Our story is about a minority assistant coach who gets passed on for head coachi
 ### Uniqueness
 ### Dominant/Counter Narrative
 ***
-## [Storyboard SP2](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Storyboard)
+## [Storyboard SP2](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Storyboard-SP2)
 ### Storyboard Ideas
 ### Storyboard #1
 ### Storyboard #2
@@ -38,7 +38,7 @@ Our story is about a minority assistant coach who gets passed on for head coachi
 ### Meeting Notes
 ### Team Charter
 ***
-## [Feedback SP2](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Feedback)
+## [Feedback SP2](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Feedback-SP2)
 ### Feedback Table
 ***
 ## Product Handover Notes
