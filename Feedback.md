@@ -1,3 +1,4 @@
 # Feedback
 
-![Feedback Chart](https://i.imgur.com/Tnj8fT5.png)
+![Feedback Chart 1.1](https://i.imgur.com/jkFiGkv.png)
+![Feedback Chart 1.2](https://i.imgur.com/A5AQCug.png)
