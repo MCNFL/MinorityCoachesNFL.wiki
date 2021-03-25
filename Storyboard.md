@@ -22,10 +22,21 @@ When one of them reads over the resume out loud, it is clear that the black assi
 The deliberation continues, but the result is the white assistant coach getting the job. Before the news is released officially, the front office member lets the black coach know of the decision.
 
 ### Storyboard
-(Insert Storyboard Images Here)
+![Storyboard 1.1](https://i.imgur.com/T2xlW6q.png)
+![Storyboard 1.2](https://i.imgur.com/hD8wUZZ.png)
+![Storyboard 1.3](https://i.imgur.com/Y8RaL5A.png)
+![Storyboard 1.4](https://i.imgur.com/tm0l8PR.png)
+![Storyboard 1.5](https://i.imgur.com/f1DiZEI.png)
+![Storyboard 1.6](https://i.imgur.com/xk6YhNI.png)
+![Storyboard 1.7](https://i.imgur.com/utPTzz6.png)
 
 ### Explanation
-(Insert Explanation Paragraphs Here)
+The storyboard above incorporates a few perspectives, but really only is filmed from Coach Thompson’s perspective,  into the overall story. The first perspective is the minority coach himself, Coach Thompson. He has been a successful assistant coach for several years and has never had the opportunity to be a head coach. He has led his teams to Super Bowls throughout his career and has quite an extensive and unique resume through the variety of positions he has held in the past. He is on his way for a rare opportunity to interview for a head coaching position. The next perspective is the other candidate, who is a white man. He is not as qualified as Coach Thompson and seems unprepared for the interview. He arrives late to the interview but is still allowed to enter before Coach Thompson. This man clearly does not deserve the job but is getting treated better by the front office members and ultimately receives the job over Coach Thompson. The next perspective is the front office members who continue to be friendly with and biased towards the white coach despite his lack of qualifications. They are much more partial to the white man and do not treat Coach Thompson in the same manner. As a result, they have a biased perspective and are not equitable in their standards. The last perspective is Mr. Stevens, the lone front office member, who factors in the vast discrepancy between the two candidates. He clearly sees that what is going on is not acceptable and wants to treat both candidates equally. His opinions and thoughts, however, are ignored by the rest of the front office members as everyone else does not agree with what he has to say. 
+
+The major stakeholders in this story include a few different groups of people. First, there are front office members who ultimately have control over the issue of a lack of minority head coaches in the NFL. They are quite significant to the overall story as they ultimately decide who is hired for prominent positions within an organization. The next stakeholder is the assistant coaches, who are presented as candidates in this story. These coaches have been assistants for a while, and despite the varying degrees of past success, both are trying to elevate from their current positions. However, the demographics of these assistant coaches, ultimately is the reason for the differences in the ways they are treated and assessed for prominent positions. The final stakeholder is the players themselves. They have to have a less qualified coach because of the decisions made by people who aren’t even playing and who are clearly biased. This could lead to a worse outcome for the season than if Coach Thompson or even any other more qualified candidate was chosen.
+
+The ideas throughout this storyboard rapidly evolve. We start off by seeing a quite confident and ecstatic Coach Thompson who finally believes this will be his opportunity for a much deserved promotion. As the story progresses, however, he starts to notice the inequities that occur between the ways he is treated in the front office conference room and the ways another white male candidate is treated. Slowly, his once up-lifted mood, turns into despair and frustration.
+
 
 ## Storyboard #2: Coach Thompson and his Family
 
