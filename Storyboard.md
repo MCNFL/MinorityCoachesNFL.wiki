@@ -40,6 +40,8 @@ The ideas throughout this storyboard rapidly evolve. We start off by seeing a qu
 
 ## Storyboard #2: Coach Thompson and his Family
 
+[([Black Coaches' Different Outlooks on Life](https://www.nydailynews.com/sports/football/ny-sports-phillips-super-bowl-coaches-column-20190128-story.html ) 
+
 ### [The perspective changes to Coach Thompson]
 He has the phone on speakerphone with his family and waits eagerly for the man to break the news. When the news is broken, the man looks disappointed but not surprised. His wife and daughter console him, and his face is on the verge of tears ,but he holds them in. 
 
