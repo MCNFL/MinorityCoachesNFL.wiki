@@ -7,13 +7,13 @@ by Aayushya Agarwal, Peyton Moffatt, Aditya Sharma, and Kayla Levine
 Our story is about a minority assistant coach who gets passed on for head coaching vacancies while they watch other, maybe less qualified, assistant coaches get the jobs. Our story is for anyone who is willing to learn about what it’s like to be a minority coach in the NFL. We want the audience to have more of an open mind after viewing our experience and break out of assumptions they have regarding specific demographics. 
 
 
-## [Sport and Culture SP1](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Sport-and-Culture)
+## [Sport and Culture SP1](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Sport-and-Culture-SP1)
 ### Focus
 ### Role of Culture
 ### Socio-political Culture
 ### Different Perspectives
 ***
-## [Perspective Taking SP1](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Perspective-Taking)
+## [Perspective Taking SP1](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Perspective-Taking-SP1)
 ### Sides of the Story
 ### Emphasis from Each Side
 ### Perspective of Focus
