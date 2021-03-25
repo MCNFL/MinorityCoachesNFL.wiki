@@ -28,15 +28,18 @@ Want to be able to do each staging post in a spaced out manner; this means follo
 
 ### Deliverables and Deadlines
 * **Week One**: _(finish by March 9)_
-Complete research for the questions (on canvas staging post #2) Research while keeping the questions in mind. 
+Complete research for the questions (on canvas staging post #2) Research while keeping the questions in mind. Each person should complete their own research by the start of class on March 9. 
 
 * **Week Two**: _(finish by March 16)_
-Answer the questions using research from external sources 
+Started to brainstorm ideas for possible story arcs, perspectives, and storyboards. Each team member should come prepared to discuss a possible idea they came up with and 3 perspectives to accompany it by the start of class on March 16.  
 
-* **Week Three**: _(finish by March 25)_
-Put everything on the website and adding photos and videos (storyboard too)
+* **Week Three**: _(finish by March 23)_
+Throughout the week between March 16 and March 23, each team member should complete their specified role. Aayushya will be in charge of creating story boards for the pre-agreed upon ideas as a group. Peyton will work on the feedback section. Adi will work on creating scripts for the storyboard, while also considering how technology can play a role. Each team member should complete their roles by the start of class of March 23. 
+
+Class time on March 23 will be used as a group layered approach. During this session, each team member will overlook the other individuals work and provide feedback and insight. This goal of this workshop time is to ensure everyone in the group is on the same page and each member's work has received multiple perspectives. 
 
 **Due: March 25**
+The project is due on March 25. Before then, each team member is responsible for translating their respective section onto Github. This should be done after the layered approach is complete. The overall project is due at the start of class on March 25 via a URL link on Canvas. 
 
 
 * Above is a mini timeline our group created on the first day of planning for staging post 2. We broke the project into three components: research, answering the required questions, and adding to the site. These are the deliverables each of us will need to turn in prior to the due dates. This will allow us to collaborate together when we meet in breakout rooms on Thursdays to discuss each other's work and talk about any next steps that are needed. 
