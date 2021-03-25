@@ -4,33 +4,60 @@
 We will need to be both efficient and collaborative. More importantly, we must treat every group member with the same amount of respect and be understanding to one and another to create a harmonious environment.
 
 ### Individual Goals and Strengths
-* **Name:** Peyton Moffatt; **Strengths:** Willing to contribute, gets work done; **Goals for Project:** Work well together, get project done well
-* **Name:** Kayla Levine; **Strengths:** Good at research, creative, hard worker; **Goals for Project:** Create specific roles, have equal work loads, work together
-* **Name:** Aditya Sharma; **Strengths:** Works efficiently; **Goals for Project:** Work collaboratively
-* **Name:** Aayushya Agarwal; **Strengths:** Efficient, collaborative; **Goals for Project:** Work efficiently, have specific roles
+* **Name:** Peyton Moffatt; **Strengths:** Willing to listen to what someone else wants/tells me to do, hardworking; **Goals for Project:** 
+Get things done in a timely manner, using deadlines and holding each other accountable
+* **Name:** Kayla Levine; **Strengths:** Good at research, creative, hard worker; **Goals for Project:** 
+Want to finish parts of the project at specific earlier deadlines
+* **Name:** Aditya Sharma; **Strengths:** Can use GitHub well, good with technology, takes advice well, can compromise easily
+ **Goals for Project:** 
+Front Load work so that the last couple of days before the staging post is due are not stressful
+* **Name:** Aayushya Agarwal; **Strengths:** 
+Can take on the role as a leader, listens to the group and encourages everyone’s ideas to be shared, patient, organized and adheres to deadlines, transparent with group members; **Goals for Project:** 
+Want to be able to do each staging post in a spaced out manner; this means following deadlines and using the group as a way for every member to check over one and another (layered approach), and wants to do well overall on the project and course. Wants group to be transparent with one and another so we understand everyone’s circumstances 
+
 
 ### Communication Norms
-* We are going to communicate daily on what we are going to do each day and what everyone is responsible for. Everyone in the group should always be aware of the roles of each member. There should not be any confusion or doubt regarding contributions of other group members. 
-* Our means for communication is mainly GroupMe.
-* The expected response time should be a few hours. It might be helpful to specifically direct a message to a certain group member if needed. Another group member should be willing to respond if no one else is responding to establish clear communication among the group. 
-* Comments regarding other’s work/progress should be made on GroupMe. This is because our group has a chat with all four members. So, if a change needs to be made, the whole group can see it as a whole. 
-* Initially, no leader was established. However, as the project develops, it is likely that someone will become a leader naturally. 
+* The standards that we are setting for general team communication is timely responses. In the last staging post, there were instances communication was unresponsive. If one member does not respond to a particular message, it is the responsibility of another member to respond to ensure the team remains in communication with one another. 
+
+* We will continue to use GroupMe as a form of communication. This time, however, we hope to meet more via Zoom on weekends to discuss each other’s work and progress. 
+* The expected response time for communications should be a few hours. We understand that any particular group member may not be able to respond on a particular day. Due to this, it is the responsibility of the team to respond to any unanswered messages within a few hours even if the message is not directed towards them. This will ensure that there is constant communication among the group and each individual can get any questions or comments answered as soon as possible. 
+* Starting from this staging post, we will start to make direct comments on our Google Doc with our research. In the last staging post, we merely provided feedback through messages, which may not have been the best way. Commenting directly on the Google Doc allows an individual to see exactly where the feedback is addressed to and how to fix it. It allows the whole group to see in a clear manner as well. 
+
+* Aayushya will function as the leader. In the last staging post, a leader was not established, however Aayushya naturally became one. For this staging post and beyond, he will be the leader. As a result, he is in charge of ensuring each individual meets their deadlines, is aware of what they need to do, and ensures that there is not a lack of communication for extensive periods of time. 
+
 
 ### Deliverables and Deadlines
-* We need to make sure to create a story template, while answering all the questions required of us for staging post 1, as well as en elevator pitch. On GitHub, we need to incorporate a variety of photos and videos that resonate with the answers to the questions. 
-* We need to have this completed and submitted to Canvas before class on March 2.
-* We plan to meet on zoom once a week during the weekends. We do not necessarily need to work during this time but maybe ask and answer questions as a group and ensure there isn’t any withstanding doubt or confusion among any team member. 
+* **Week One**: _(finish by March 9)_
+Complete research for the questions (on canvas staging post #2) Research while keeping the questions in mind. 
+
+* **Week Two**: _(finish by March 16)_
+Answer the questions using research from external sources 
+
+* **Week Three**: _(finish by March 25)_
+Put everything on the website and adding photos and videos (storyboard too)
+
+**Due: March 25**
+
+
+* Above is a mini timeline our group created on the first day of planning for staging post 2. We broke the project into three components: research, answering the required questions, and adding to the site. These are the deliverables each of us will need to turn in prior to the due dates. This will allow us to collaborate together when we meet in breakout rooms on Thursdays to discuss each other's work and talk about any next steps that are needed. 
+* Each mini-deadline will be due the Tuesday before class (12:20 pm EDT). This way members have exactly a week for each deadline. 
+* In addition to meeting on Thursdays in class during breakout sessions, our group plans to find times where all 4 of us are free (preferably on weekends), to meet for an hour or so via Zoom. This will allow us to share our individual progress on the work we have done for the next mini-deadline and provide feedback to one another. 
+ 
 
 
 ### Reporting Plan / Trouble-Shooting Guidelines
-* Each group member is required to attend team meetings in a timely manner. Times of team meetings will be established ahead of time based on the availability of each team member. 
-* We will manage attendance by making a pledge before the assignment starts. As long as everyone agrees to a time, they will need to abide by it. We will learn to respect each other’s time and also establish our viewpoints regarding the assignment and project. 
-* We will have multiple members reading over each other’s works as they are working. This will enable a member to point out whether a specific portion is of poor quality and can ask the member to improve the work before they continue. It is best that poor quality is pointed out fast, rather than when the member is finished writing.
-* We will need to be gentle and polite as a group. It is understandable that a team member might have other commitments that are causing them not be able to spend as much time on this project. However, it is important that we are clear with one another and ensure we mention any possible time crunches ahead of time. 
-* We will need to ensure that as a group we deal with any conflicts. A conflict discussed in a civil manner as a team is much better than individual conflicts. If we can treat everyone with respect and empathize with one and another, we can calmly discuss future steps. 
+* All team members are fully expected to attend team meetings and be on time, unless specified to the full group. It is not fair for other members if not everyone is present and meeting as a group is an essential aspect of checking over everyone’s work and providing feedback. 
+* If a team member does not attend a meeting, arrives late, or turns in work late continuously, we might need to directly talk to the team member and ask them if something is going on. It might be that they are stressed over another class or dealing with something personally. Thus, we should gently ask them, as a group, and encourage and support them. If this happens continuously, then this might be a more severe problem, where the instructors might need to be informed. 
+*Creating mini-deadlines and meeting as a group via zoom will ensure that rushed, poop quality is not turned in by our team. By meeting often, members will be required to produce quality work as others will be checking over it. In addition, since multiple members will be checking over a member’s work, it will become refined and clear. 
+
+* If a peer continuously produced poor quality, it might be a good idea to talk to that member about their goals in this project. It could be possible that their goals and perceptions of the class have changed from the initial point in the project. Therefore, it is important that we are all transparent with each other and if anything new occurs whether it is in our academic and personal lives or merely objectives of the class, it is important we come forward about it, so we can handle it calmly and constructively. 
+
+* Any possible conflicts that occur should first start off as a group through communication. The group should communicate together about these conflicts and try to work it out as a group. Whenever these conflicts occur, it is important that there is constant communication between everyone in the group so that everyone knows how best to handle and address the situation. If it is difficult to resolve conflicts in an asynchronous setting, then it might be best to work out the conflict during either a team meeting or in class over a breakout room. When resolving a conflict, we need to be patient and listen to everyone’s point of view. As a result, it is again important that we are transparent with one and another  and we are fully aware of everyone’s responsibilities and goals for this class. 
 
 ### Resources
-* Our group will most likely need to reference mostly towards the Canvas site and Google doc. This is because we will do all of our research and brainstorming in a shared Google doc which we will then translate towards our Github site. We also will refer to the Canvas site, especially the outline of the staging post assignment, where we can see what is required of us to complete. 
+* We will need to specifically reference our Google Doc, which consist mostly of the research and background information that we conducted over the first week of Staging Post 2. We will start off by directly answering the required questions on the Google Doc and then use the GitHub site to translate it towards the site in a manner that connects and flows well. We will also need to refer to the Canvas site, in particular the rubric, to ensure that we are doing everything that is asked of us and we do not forget anything in particular. 
+
+
 
 ## Notes
 The following is a recreation of our brainstorming process notes.
