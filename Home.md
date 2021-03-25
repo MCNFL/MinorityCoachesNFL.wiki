@@ -28,9 +28,13 @@ Our story is about a minority assistant coach who gets passed on for head coachi
 ### Uniqueness
 ### Dominant/Counter Narrative
 ***
+## [Storyboard]
+***
 ## [Collaboration](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Collaboration)
 ### Meeting Notes
 ### Team Charter
+***
+## [Feedback]
 ***
 ## Product Handover Notes
 
