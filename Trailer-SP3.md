@@ -2,4 +2,4 @@
 
 Here is the link to our trailer:
 
-[Trailer](https://www.youtube.com/embed/wBjIGlDwN0w)
+[Trailer](https://youtu.be/wBjIGlDwN0w)
