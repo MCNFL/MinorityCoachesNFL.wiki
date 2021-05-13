@@ -475,4 +475,7 @@ Roger Goodell was disappointed that there were only 2 minority head coaching hir
 We started each putting together our own ideas onto the document, and then we discussed what approach we would take. The brainstorming process really helped us get all of our thoughts and feelings out there so we could come up with a plan that we all like and we all agreed with.
 At first we were stuck on what to choose, but the brainstorming helped up to see the marginalization that exists within the hiring process. We were trying to tackle all of the different possible viewpoints regarding the issue, but we ended up wanting our audience to be able to empathize with the individual affected.
 
+## Feedback Incorporation
 
+![Feedback Chart 1.1](https://i.imgur.com/mzFWjNZ.png)
+![Feedback Chart 1.2](https://i.imgur.com/eXA5FtH.png)
