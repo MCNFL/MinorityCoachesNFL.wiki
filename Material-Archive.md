@@ -479,3 +479,142 @@ At first we were stuck on what to choose, but the brainstorming helped up to see
 
 ![Feedback Chart 1.1](https://i.imgur.com/mzFWjNZ.png)
 ![Feedback Chart 1.2](https://i.imgur.com/eXA5FtH.png)
+
+
+***
+
+# Staging Post 3
+
+## Trailer
+
+Here is the link to our trailer:
+
+[Trailer](https://www.youtube.com/watch?v=-d0WK9HfOpI)
+
+***
+
+## Prototype
+
+Link to our prototype:
+
+[Prototype](https://share.proto.io/EQFOG6/)
+
+***
+
+## Wireframe
+
+![Wireframe 1](https://i.imgur.com/EZluDhS.png)
+![Wireframe 2](https://i.imgur.com/nprfwoS.png)
+![Wireframe 3](https://i.imgur.com/gAsiWbu.png)
+![Wireframe 4](https://i.imgur.com/yY3Fekn.png)
+![Wireframe 5](https://i.imgur.com/i6heNzw.png)
+![Wireframe 6](https://i.imgur.com/OfSgk6T.png)
+![Wireframe 7](https://i.imgur.com/dbl8Bne.png)
+![Wireframe 8](https://i.imgur.com/KECe3OS.png)
+![Wireframe 9](https://i.imgur.com/eKVdiy0.png)
+
+***
+
+## Collaboration & Teamwork SP3
+
+### Team Objective
+We will need to be both efficient and collaborative. We should divide work based on each other’s strengths and passions. More importantly, we must treat every group member with the same amount of respect and be understanding to one and another to create a harmonious environment.
+
+### Individual Goals and Strengths
+- Name: Peyton Moffatt; Strengths: Willing to listen to what someone else wants/tells me to do, hardworking; Goals for Project: Get things done in a timely manner, using deadlines and holding each other accountable
+- Name: Kayla Levine; Strengths: Good at research, creative, hard worker, collaborative, can kind of draw, editing writing, and listens to others; Goals for Project: Want to finish parts of the project at specific earlier deadlines
+- Name: Aditya Sharma; Strengths: Can use GitHub well, good with technology and audio/visuals, takes advice well, can compromise easily Goals for Project: Front Load work so that the last couple of days before the staging post is due are not stressful
+- Name: Aayushya Agarwal; Strengths: Can take on the role as a leader, listens to the group and encourages everyone’s ideas to be shared, patient, organized and adheres to deadlines, transparent with group members; Goals for Project: Want to be able to do each staging post in a spaced out manner; this means following deadlines and using the group as a way for every member to check over one and another (layered approach), and wants to do well overall on the project and course. Wants group to be transparent with one and another so we understand everyone’s circumstances
+
+### Communication Norms
+- The standards that we are setting for general team communication is timely responses. In previous staging posts, there were instances where communication was susceptible to untimely responses. If one member does not respond to a particular message, it is the responsibility of another member to respond to ensure the team remains in communication with one another.
+- We will continue to use GroupMe as a means of daily communication. We will also set up weekly Zoom meetings as per the group’s schedule to review mini-tasks assigned as per the deadlines we create. The objective of these Zoom meetings is to discuss each other’s work and incorporate the layering approach to one another’s work. 
+- The expected response time for communications should be a few hours. We understand that any particular group member may not be able to respond on a particular day. Due to this, it is the responsibility of the team to respond to any unanswered messages within a few hours even if the message is not directed towards them. This will ensure that there is constant communication among the group and each individual can get any questions or comments answered as soon as possible.
+- Likewise, for Zoom meetings, a group member must give at least 24 hours notice if they cannot attend a particular meeting or will be late. If multiple members in the group state they cannot meet any given meeting ahead of time, then the group will reschedule the meeting for an alternative time. Nonetheless, each member should complete their work by the deadline, even if they cannot attend any given meeting. 
+- In asynchronous environments, each group member should provide feedback to one another via Google comments on the shared Google doc where all work is completed. The feedback should be suggestions or alternative ideas that a particular member could approach their task. These comments should not change any of the original work but rather be a guide and suggestion for a member to improve their week by receiving alternative perspectives. As a result, the entire group can see feedback together in an asynchronous environment
+- In synchronous environments like the weekly Zoom meetings, each member of the group will have time to discuss any suggestions to one another’s work. As a result, it is important that each member reviews one another’s work prior to the synchronous meeting, so that effective feedback can be given to each group member to improve quality of work. Cameras will be required to be turned on during the meeting to ensure for effective nonverbal communication that can benefit the development of the group. 
+- Similar to the last staging post, Aayushya will function as the leader. This worked out well during the previous staging post as the group was able to effectively communicate and divide labor equally. As a result, the group will not change this component for the upcoming staging post. The group recognized that explicitly mentioning a leader beforehand is important after the struggles faced in Staging Post 1, when a leader was naturally established instead. Aayushya will be in charge of ensuring that each group member meets their deadlines, is aware of what they need to do, and ensures that there is not a bridge/gap in communication for extensive periods of time. He will also ensure that each group member comes prepared to synchronous meetings by reading over each other’s work and having their camera on during meetings.
+
+### Deliverables and Deadlines
+- Week One: (finish by April 1) Each group member is responsible for watching the VR films and work by VR creators suggested from the feedback in SP2. This will give the group more insight into how to effectively use VR techniques and technology into our experience.	
+  - Zoom meeting on the weekend of April 3-4 to discuss each other’s opinions and thoughts regarding these experiences. Brainstorm ways to incorporate some elements in our experience 
+- Week Two: (finish by April 8) Start to work on the primary deliverables for staging post 3. In particular, each member should complete their mentioned role for the wireframe and prototype. Each team member should come prepared to present their work in the upcoming zoom meeting on the weekend. 	
+  - Zoom meeting on the weekend of April 10-11 to discuss and provide feedback to each other’s work. Each member should have already read and provided feedback of the group’s work on the wireframe and prototype via Google comments prior to the meeting. 
+- Week Three: (finish by April 15) Complete the remaining primary deliverables for staging post 3. In particular, each member should complete their mentioned role for the trailer component. As each group member completes their roles for the primary deliverables, they should add to the feedback table how in particular they incorporated feedback from the instructors. Each team member should again come prepared to present their work in the upcoming zoom meeting on the weekend. 
+  - Zoom meeting on the weekend of April 17-18 to again discuss and provide feedback on each other’s work in relation to the trailer. The group will brainstorm strategies needed to refine the trailer for the coming days. Again, each member will have time in the meeting to discuss their individual thoughts. Each team member should come prepared having watched the trailer and have taken notes. 
+  - Workshop time on Thursday April 15 will be spent brainstorming ideas for the trailer. Since this week is designed to be spent working on the trailer, each member can briefly mention their thoughts and approaches of the trailer to the group, along with receiving feedback on ways to improve the strategies to create the trailer. 
+- Week Four: (finish by April 20) Each member should show the deliverables to three other peers (playtesting). In total, at least 12 people should have viewed the experience. This includes the trailer, wireframe, and prototype. Each member should then edit the work based on mutual feedback received to best refine the deliverables. By this date, all deliverables should be completed. Between this time and Thursday April 22, the due date for Staging Post 3, each group member should contribute in putting together the content of Staging Post 3 from the Google Doc to GitHub. 
+  - Zoom meeting on April 20 to go over feedback received from playtesting. The group will use this zoom meeting to refine the deliverables for Staging Post 3 as a group. Each member will have time to mention the feedback received from their peers. Thus, each member should prepare a notes summary of the feedback received from playtesters to share during the meeting with the group. 
+- Due: April 22 The project is due on April 22. Before then, each team member is responsible for translating their work onto GitHub. This should be done once all team members read over the deliverables and check for grammatical errors. The overall project is due at the start of class on April 22 via a URL link on Canvas. 
+  - Above is a mini timeline our group created on first day of planning for staging post 3. We broke the project into four components: familiarizing ourselves with past VR work, wireframing and prototyping, creating the trailer, and playtesting our experience with our peers. These consist of the deliverables that each of us will need to complete prior to the due dates we set for ourselves. This will allow us to efficiently collaborate with one another during breakout sessions on Thursdays in class. 
+  - Each mini-deadline, with the exception of week four, will be due the Thursday before class (12:20 EDT) of each week. On week four, the mini-deadline is due on Tuesday before class (12:20 EDT). This way the group will have exactly a week to complete each deadline.  
+  - In addition to meeting during breakout rooms on Thursdays, our group will schedule weekly zoom meetings on the weekends, when the four members are all free. During this time, each group member will present feedback to the rest of the group. This will allow us to share our individual progress on the work and also use the layering approach to best incorporate everyone’s perspectives into the deliverables.
+
+### Reporting Plan / Trouble-Shooting Guidelines
+- All team members are fully expected to attend team meetings and be on time, unless specified to the full group 24 hours prior to the meeting. It is not fair for other members if not everyone is present and meeting as a group is an essential aspect of checking over everyone’s work and providing feedback.
+- If a team member does not attend a meeting, arrives late, or turns in work late continuously, we might need to directly talk to the team member and ask them if something is going on. It might be that they are stressed over another class or dealing with something personally. Thus, we should gently ask them, as a group, and encourage and support them. If this happens continuously, then this might be a more severe problem, where the instructors might need to be informed. 
+- Creating mini-deadlines and meeting as a group via zoom will ensure that rushed, poor quality is not turned in by our team. By meeting often via zoom, members will be required and incentivized to produce quality work as others will be checking over it. In addition, since multiple members will be checking over a member’s work, it will become refined and clear.
+- If a peer continuously produces poor quality, it might be a good idea to talk to that member about their goals in this project. It could be possible that their goals and perceptions of the class have changed from the initial point in the project. Therefore, it is important that we are all transparent with each other and if anything new occurs whether it is in our academic and personal lives or merely objectives of the class, it is important we come forward about it, so we can handle it calmly and constructively.
+- Any possible conflicts that occur should first start off as a group through communication. The group should communicate together about these conflicts and try to work it out as a group. Whenever these conflicts occur, it is important that there is constant communication between everyone in the group so that everyone knows how best to handle and address the situation. If it is difficult to resolve conflicts in an asynchronous setting, then it might be best to work out the conflict during either a team meeting or in class over a breakout room. When resolving a conflict, we need to be patient and listen to everyone’s point of view. As a result, it is again important that we are transparent with one and another and we are fully aware of everyone’s responsibilities and goals for this class.
+
+### Resources
+We will need to specifically reference our group’s shared Google Doc that contains information relevant to work on Staging Post 3. This doc consists of storyboards and research we made in past staging posts that will guide our work over the coming weeks. We will start off the assignment by watching relevant VR experiences to better understand how to incorporate technology and VR skills into our work. We will refer to the class Canvas site, in particular the rubric and relevant lecture slides, to ensure that we are doing everything that is asked of us and that we produce high quality work
+
+### Staging Post 2 Debrief
+
+- **What Went Well**
+  - We had much better communication methods during staging post 2. We divided the labor equally and everyone completed their roles in a timely manner. This enabled our entire group to be able to check over each other’s work and provide feedback to one and another. 
+  - Everyone was able to work with their strengths. For instance, Kayla drew the sketches, while Peyton and Adi focused on the tech aspects. Aayushya did the writing components within the storyboard. 
+  - We continued to make deadlines for small parts of the project 
+  - We kept open communication within the group throughout the projectCreated an equal division of labor so that everyone continued to contribute
+  - We spaced out work, so that there wasn’t a lot of cramming needed at the end 
+  - We were either editing or writing a portion of each part of the staging post, so everyone understood the direction that the team wanted the project to head towards. 
+  - Since various members were writing different components of the project, we ensured to add a large amount of detail to ensure that everyone was aware of each other’s opinions and perspectives. This ensured there was a lack of confusion during the layering stage. 
+  - We want to continue to add enough detail and nuances to our writing to ensure that during the layering stage, every member of the team knows the writer’s goals and their intentions. 
+  - We all knew when we were expected to complete deadlines because of the team charter 
+  - We were able to divide things more equally based on each person’s strengths
+  - The team charter provides context to all members of the team to follow deadlines and attend meeting sessions. It serves as motivation for not ‘slacking off’ as the group will need everyone’s weekly contributions to progress through to the next deadline.
+  - The team charter serves as a way to ensure the group is transparent with one and another. In the charter, we can freely state our respective goals and strengths or possible barriers so that everyone is aware of each member’s contribution capabilities
+- **What Didn't Go Well**
+  - We had some trouble with the interpretation of the instructions, so I think we either need to read the instructions multiple times or ask more questions
+  - We also had some trouble putting the charts onto GitHub, and we had to figure out a somewhat difficult way of going about this
+  - We were unable to put the charts we made for the storyboarding onto GitHub copying and pasting, so we had to figure out a way to screenshot the charts and get them on. That was also difficult, so we had to put the screenshots into imgur, which was how we got them into GitHub
+  - There was some difficulty with the camera descriptions, as they weren’t consistent because two different people wrote them for the separate storyboards, and there wasn’t much communication on that portion of the project. We ended up having to change that anyways, but it led to more work having to be done than we needed
+  - We have to work on our communication of what we are writing and how we are writing it so that everything is more consistent
+  - We still had some trouble with setting clear deadlines that were achievable in the amount of time given
+  - We will need to make sure next time that we give enough time to complete the tasks for each deadline. We shouldn’t just set the deadlines for the next class since some things will need more time than others
+  - We should thus set more clear deadlines for each task with the time the task will take in mind
+  - We will make sure to communicate how we are writing things (the style, perspective, tone etc.) rather than just what to write
+  - We will need to identify more efficient ways of inserting the charts into GitHub if we can, and if not give more time to insert those charts
+
+- **What We Will Take to Staging Post 3**
+  - Our team felt the most productive and happy when creating the storyboards. It was nice to see that we all played a role in designing it. We believed that we were able to portray the creativity and imaginative aspect of our project and used VR technology to best capture the sketches and ideas we imagined
+  - We can continue to create an equal division of labor for specific components of our project. For instance, each of us can be responsible for a certain component of the project. We can create roles based on the strengths of each team member, which will ensure that every member is interested and eager about their respective roles. This will also produce the highest quality of work possible for the various sections. 
+  - We would like to be more mindful of the instructions next time. We felt as if we started becoming familiar with the project’s requirements too late into the staging post. While we planned division of labor fairly well, this would have been even more efficient if we had known all of the expectations for the assignment. 
+  - Everyone in the team will need to make sure to read staging post 3’s instructions on Canvas at the very beginning of the project. The group can then raise any questions of confusion or doubt, to which other members or instructors can answer. This will ensure that we are all on the same page as for the assignment’s instructions 
+  - The team would like to continue to maintain a constant form of communication with one and another. This will ensure that everyone is aware of what each person is doing within the team. If there is any doubt, then other members of the team can help us. To continue this, we need to ensure that the response time for messages is not long (not more than a few hours), and that we do not have several days without communication. It is important that we remain communicating regarding the project on a near daily basis during the staging post assignments. 
+
+### Evaluation Criteria
+- Clear communication - if there is constant communication among the group and everyone fully understands their roles and responsibilities. 
+- Support for other team members - if everyone is respectful of each other and also ensuring that they are doing their part so that other members do not need to carry the load
+- Meeting deadlines - if everyone in the group meets their weekly mini-deadlines. Instead of merely meeting the deadlines, though, are the group members contributing high quality work each 
+
+### SWOT Analysis
+**Strengths:**
+We had much better communication standards during this staging post. We were very responsive to one and another and we split up the division of labor equally, to best suit the strengths of each team member.
+
+**Weaknesses:**
+There was confusion regarding the instructions and expectations of the project; we will need to ensure that every team member reads the instructions of staging post #3 well ahead of time and raises questions to the group or instructors. 
+
+**Opportunities**
+The team should explicitly mention to one and another the requirements of the project. This will ensure that we remain consistent in our writing throughout the assignment, as if different members have different thoughts regarding the expectations of the assignment, then the writing/standard will not be consistent throughout the assignment. 
+
+**Threats**
+A possible threat is the communication standards of our team. If we become unresponsive with one another and there isn’t constant communication, then it will be very difficult to progress through deadlines, even if we all have the best ideas.
+
+### Division of Labor
+The labor was split up into the various deliverables required as a part of staging post 3. Kayla was the creator of the 3D visuals that existed as a part of the prototype, along with sketching any additional pictures needed for the wireframe, she also made the prototype including the descriptions and slides. Aditya contributed towards the overview component of the wireframe, in particular how technology and other VR elements would be used in our experience. Aayushya contributed towards making changes to the overall experience, such as figuring out how to best add tension and create an overall story arc for the two storyboards, along with working on the feedback and collaboration components of the project. Peyton worked on creating the trailer for the VR experience. While these were the primary roles for each team member, every individual implemented the layering approach and contributed in some form by providing feedback or edits whenever needed. 
+
+### Improvements
+While our group went about implementing strategies that worked well during staging post 2, there are definitely aspects that can be improved in preparation for the final staging post. For instance, we could create strategies to ensure that our writing is of a consistent voice. Since each team member has different primary roles, often the tone/style of our writing is not consistent when moving from one deliverable to another. Thus, we should keep this in mind when dividing roles for the final staging post. Also, we could do a better job of ensuring there is more front-load work. When creating the deadlines, we did not factor in busy times a part of the CMU schedule. Thus, in staging post 4, we should create mini-deadlines that are in accordance with the exam schedule at CMU, so that we do not create a lot of work on a week where we already would have a lot going on in other classes. Likewise, we can create more work on a lighter week, where there aren’t exams or other commitments required of us.
+
