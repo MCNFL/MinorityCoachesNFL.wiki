@@ -115,3 +115,304 @@ We find this story to be compelling and worth promoting to a large group of peop
 ### Dominant/Counter Narrative
 
 This story is a dominant narrative because the story that is being presented is entirely of what is directly occurring. In other words, our story isn’t trying to tell a counter narrative about the norms of hiring practices. The dominant narrative in our story is essentially an “invisible hand” that is forcing minority NFL coaches to be in the marginalized situation they are in, and the coaches who are of caucasian descent to be hired and promoted. We want to show the story as it actually is in the NFL in terms of hiring practices and game coaching decisions, so while it may appear to be objective, that is not our intention. 
+
+***
+## Staging Post 1 Collaboration
+
+### Team Objective
+We will need to be both efficient and collaborative. More importantly, we must treat every group member with the same amount of respect and be understanding to one and another to create a harmonious environment.
+
+### Individual Goals and Strengths
+* **Name:** Peyton Moffatt; **Strengths:** Willing to listen to what someone else wants/tells me to do, hardworking; **Goals for Project:** 
+Get things done in a timely manner, using deadlines and holding each other accountable
+* **Name:** Kayla Levine; **Strengths:** Good at research, creative, hard worker, collaborative and can listen to others; **Goals for Project:** 
+Want to finish parts of the project at specific earlier deadlines
+* **Name:** Aditya Sharma; **Strengths:** Can use GitHub well, good with technology and audio/visuals, takes advice well, can compromise easily
+ **Goals for Project:** 
+Front Load work so that the last couple of days before the staging post is due are not stressful
+* **Name:** Aayushya Agarwal; **Strengths:** 
+Can take on the role as a leader, listens to the group and encourages everyone’s ideas to be shared, patient, organized and adheres to deadlines, transparent with group members; **Goals for Project:** 
+Want to be able to do each staging post in a spaced out manner; this means following deadlines and using the group as a way for every member to check over one and another (layered approach), and wants to do well overall on the project and course. Wants group to be transparent with one and another so we understand everyone’s circumstances 
+
+
+### Communication Norms
+* The standards that we are setting for general team communication is timely responses. In the last staging post, there were instances communication was unresponsive. If one member does not respond to a particular message, it is the responsibility of another member to respond to ensure the team remains in communication with one another. 
+
+* We will continue to use GroupMe as a form of communication. This time, however, we hope to meet more via Zoom on weekends to discuss each other’s work and progress. 
+* The expected response time for communications should be a few hours. We understand that any particular group member may not be able to respond on a particular day. Due to this, it is the responsibility of the team to respond to any unanswered messages within a few hours even if the message is not directed towards them. This will ensure that there is constant communication among the group and each individual can get any questions or comments answered as soon as possible. 
+* Starting from this staging post, we will start to make direct comments on our Google Doc with our research. In the last staging post, we merely provided feedback through messages, which may not have been the best way. Commenting directly on the Google Doc allows an individual to see exactly where the feedback is addressed to and how to fix it. It allows the whole group to see in a clear manner as well. 
+
+* Aayushya will function as the leader. In the last staging post, a leader was not established, however Aayushya naturally became one. For this staging post and beyond, he will be the leader. As a result, he is in charge of ensuring each individual meets their deadlines, is aware of what they need to do, and ensures that there is not a lack of communication for extensive periods of time. 
+
+
+### Deliverables and Deadlines
+* **Week One**: _(finish by March 9)_
+Complete research for the questions (on canvas staging post #2) Research while keeping the questions in mind. Each person should complete their own research by the start of class on March 9. 
+
+* **Week Two**: _(finish by March 16)_
+Started to brainstorm ideas for possible story arcs, perspectives, and storyboards. Each team member should come prepared to discuss a possible idea they came up with and 3 perspectives to accompany it by the start of class on March 16.  
+
+* **Week Three**: _(finish by March 23)_
+Throughout the week between March 16 and March 23, each team member should complete their specified role. Aayushya will be in charge of creating story boards for the pre-agreed upon ideas as a group. Peyton will work on the feedback section. Adi will work on creating scripts for the storyboard, while also considering how technology can play a role. Each team member should complete their roles by the start of class of March 23. 
+
+Class time on March 23 will be used as a group layered approach. During this session, each team member will overlook the other individuals work and provide feedback and insight. This goal of this workshop time is to ensure everyone in the group is on the same page and each member's work has received multiple perspectives. 
+
+**Due: March 25**
+The project is due on March 25. Before then, each team member is responsible for translating their respective section onto Github. This should be done after the layered approach is complete. The overall project is due at the start of class on March 25 via a URL link on Canvas. 
+
+
+* Above is a mini timeline our group created on the first day of planning for staging post 2. We broke the project into three components: research, answering the required questions, and adding to the site. These are the deliverables each of us will need to turn in prior to the due dates. This will allow us to collaborate together when we meet in breakout rooms on Thursdays to discuss each other's work and talk about any next steps that are needed. 
+* Each mini-deadline will be due the Tuesday before class (12:20 pm EDT). This way members have exactly a week for each deadline. 
+* In addition to meeting on Thursdays in class during breakout sessions, our group plans to find times where all 4 of us are free (preferably on weekends), to meet for an hour or so via Zoom. This will allow us to share our individual progress on the work we have done for the next mini-deadline and provide feedback to one another. 
+ 
+
+
+#### Reporting Plan / Trouble-Shooting Guidelines
+* All team members are fully expected to attend team meetings and be on time, unless specified to the full group. It is not fair for other members if not everyone is present and meeting as a group is an essential aspect of checking over everyone’s work and providing feedback. 
+* If a team member does not attend a meeting, arrives late, or turns in work late continuously, we might need to directly talk to the team member and ask them if something is going on. It might be that they are stressed over another class or dealing with something personally. Thus, we should gently ask them, as a group, and encourage and support them. If this happens continuously, then this might be a more severe problem, where the instructors might need to be informed. 
+*Creating mini-deadlines and meeting as a group via zoom will ensure that rushed, poop quality is not turned in by our team. By meeting often, members will be required to produce quality work as others will be checking over it. In addition, since multiple members will be checking over a member’s work, it will become refined and clear. 
+
+* If a peer continuously produced poor quality, it might be a good idea to talk to that member about their goals in this project. It could be possible that their goals and perceptions of the class have changed from the initial point in the project. Therefore, it is important that we are all transparent with each other and if anything new occurs whether it is in our academic and personal lives or merely objectives of the class, it is important we come forward about it, so we can handle it calmly and constructively. 
+
+* Any possible conflicts that occur should first start off as a group through communication. The group should communicate together about these conflicts and try to work it out as a group. Whenever these conflicts occur, it is important that there is constant communication between everyone in the group so that everyone knows how best to handle and address the situation. If it is difficult to resolve conflicts in an asynchronous setting, then it might be best to work out the conflict during either a team meeting or in class over a breakout room. When resolving a conflict, we need to be patient and listen to everyone’s point of view. As a result, it is again important that we are transparent with one and another  and we are fully aware of everyone’s responsibilities and goals for this class. 
+
+#### Resources
+* We will need to specifically reference our Google Doc, which consist mostly of the research and background information that we conducted over the first week of Staging Post 2. We will start off by directly answering the required questions on the Google Doc and then use the GitHub site to translate it towards the site in a manner that connects and flows well. We will also need to refer to the Canvas site, in particular the rubric, to ensure that we are doing everything that is asked of us and we do not forget anything in particular. 
+
+
+
+### Staging Post 1 De-brief
+
+#### What Went Well
+
+* We got the work done before the due date, and did it well. We also separated the work load pretty well.
+
+* Work well as a team and make sure to remind ourselves of the positives from our first stage to ensure we carryover these things into Staging Post 2.
+
+* This influences our approach to Staging Post 2by us knowing what to continue to do. We can even improve on the things that worked and we did well to make them even better.
+
+* We added onto the team charter later into staging post 1 that specified aspects regarding respecting one another, and meeting deadlines. These can be implemented throughout the semester. 
+
+
+#### What Didn't Go Well
+
+* We had some trouble communicating, but it worked out in the end.
+
+* We did not set up smaller deadlines during the staging post assignment, so our group often did large amounts of work in shorter periods of time. 
+
+* We started later than we should have, so we were kind of rushing to complete things a day or two before the due date.
+
+* There was unclear communication. In other words, we should have faster responses when communicating. 
+
+* Some lack of communication at first led to not knowing what each person should complete
+
+* We should be more transparent with one another and explicitly state our goals from both these assignments and class. In other words, how much time each of us is willing to spend, or the grade we ultimately want from this class. 
+
+* We didn’t really set concrete goals of when to do things and who was going to do them which may have been helpful
+
+* We didn’t organize meeting times with the four of us that could have helped clear the lack of communication we had. 
+
+* I think we need to set goals for when we want each specific task to be completed
+
+* We should also create penalties/consequences if deadlines or meeting times are missed
+
+* We will adjust our charter to reflect when we want things completed and we will communicate in a more effective way by setting up times to meet 
+
+
+#### What We Will Take to Staging Post 2
+
+* When we were communicating effectively and telling each other what we were doing
+
+* When all four of our group members were on the same page and communicating together
+
+* When our group said they had certain assignments due and could not spend time on a particular day
+
+* By setting up meeting times on zoom so that we can all be present and on the same page
+
+* Establishing ahead of time certain deadlines for other classes, or merely being more transparent by mentioning our goals and other responsibilities. 
+
+* Set deadlines for certain things throughout the period so we can have progress made through the whole time
+
+* Start working on the project earlier so that we don’t have to worry as much about communication as there will be more time for people to respond
+
+* Be more clear and open with one another and make sure that everyone knows their role and responsibilities. 
+
+* Set up multiple meetings over time and have set goals for each of those meetings of what we want finished prior.
+
+* Create weekly deadlines so that we manage our pace better and everyone is keeping up with their respective responsibilities. 
+
+* I think that we did a good job with balancing out the workload for each team member so I think that we should replicate this. We need to assign things to each person and make sure that each person has the same amount of work as the others. 
+
+* While we communicated towards the end, we should continue to communicate as a group from the beginning of each staging post. 
+
+
+#### SWOT Analysis
+
+**Strengths**: 
+
+We created roles for each of our group members and used the layered approach to ensure our work would be checked over multiple times by different people. 
+
+
+
+**Weaknesses**: 
+
+We had some trouble with communication and we waited too long to complete the project which made communication even more imperative, but because we didn’t have great communication, it made the project more stressful and harder to complete 
+
+
+**Opportunities**: 
+
+We should be more transparent with each other and explicitly state our other responsibilities and objectives from this class along with creating smaller deadlines within the 3 week period to ensure everyone is keeping up with their work. 
+
+
+**Threats**:
+
+We can be a threat to ourselves. We can stand in our own way by not getting things done or having poor communication of aspects of the project.
+
+
+
+
+### Notes
+The following is a recreation of our brainstorming process notes.
+*****
+
+### Staging Post 1 Research:
+
+Currently, there is a great discrepancy between the number of Caucasian coaches in the NFL and minority coaches. At times, it seems as though the hiring process for minority coaches is vastly different and much more challenging than that for a Caucasian coach. As a result, many talented and capable minority coaches are left without a chance to prove their capabilities.
+
+A recent effort made by the NFL to incentive organizations to hire more individuals from minority backgrounds for coaching and front office positions is the Rooney Rule. Initially the rule merely advocated that teams were required to interview with ethnic-minority candidates for vacant head coach positions. However, after seeing that many of these minority coach candidates were rarely obtaining the job, the NFL made a revision this past year. Now, to incentivize teams to not only interview minority candidates but to also hire them, the NFL is awarding draft picks for organizations that make these hires. These draft picks are compensatory picks that are reserved in the NFL draft and are usually third-round picks.
+
+While the NFL should not be in the position where ethnic-minority coaching candidates are disproportionally not obtaining chances to prove their capabilities of coaching in the NFL, it is promising to see the commissioner Roger Goodell take steps to alleviate the vast discrepancy that currently exists. In saying this, however, the Rooney Rule essentially objectives these ethnic-minority coaches, demonstrating that their worth and value on a team is merely the same as a third-round pick.
+
+
+Rooney Rule:
+Incentivizes NFL teams to hire people of minority backgrounds
+For draft picks
+
+The NFL does a fair enough job with promoting diversity. The league is starting to become a lot more diverse with the coaching selections, player treatment, referee selections, etc. However this doesn’t mean that the NFL is 100% perfect though.
+
+
+70% of NFL players are black, but less than 35% of assistant coaches and 6% of head coaches.
+
+There are a total of eight female coaches in the NFL out of 512 coaches. That means that 1.5% of the coaches are female. There are no female head coaches.
+
+
+***
+
+# Staging Post 2
+
+## Storyboard 1
+
+### Storyboard Ideas
+Our overall story arc consists of a minority male assistant coach named Coach Thompson. He is essentially the main perspective of our story. Our story arc focuses on two separate instances that revolve around the conflict of a lack of minority coaches in the NFL. Our intended audience is NFL fans and we hope to bring awareness and capture moments that are less known to the common NFL fan. As a result, we created two storyboards of instances that fans can learn more revolving around this injustice and spread awareness about this controversy. The first storyboard occurs inside a NFL front office, while the second one is around Coach Thompson’s household. Both of these stories create a cause and effect relationship that this controversy holds to minority coaches in the NFL.
+
+### Storyboard #1: Inside the Front Office
+
+#### Scene 1: [Before interview with Coach Thompson]
+He says goodbye to his family, including his daughter, Cami. This is where the story diverges into the two perspectives. His family has a hopeful look on their face, as they know he is extremely qualified for the job. This was the first time in 20 years that he received an interview opportunity.  Coach Thompson leaves home and drives in silence, only thinking about the interview. He thinks of the previous season, where he won his fifth Super Bowl ring, with three different teams. He had seven players on his defense make the Pro Bowl and did everything possible to set himself up for a promotion. Stopping at the reserved parking space, he gets out of his car, confidently and up-lifted. He enters the office and waits outside the conference room with just a hint of nervousness, taking in all of the sights around him. Much is happening around him. He can hear the phone constantly ringing in the front desk. Members of the front office are swarming in and out and there is a lot of activity occurring. It seems as though the team has lined up several interviews with other members on the same day. Nonetheless, he remains confident, as his resume is unmatched to even many current NFL coaches. As he reflects, the front office lady tells the Coach Thompson that they are running behind schedule and his name will be called soon. Suddenly, he sees one white man leaving the conference room ahead, looking anxious and nervous. Ready for his interview, Coach Thompson stops upon seeing another white candidate enter the room for his interview. He is confused but the front desk lady clarifies that this candidate was running late. He wonders why, even though he was running late, he was able to interview before him. He returns to his seat, eagerly waiting for his turn.
+
+### Scene 2: [Perspective switches to the interview that Coach Thompson was overhearing]
+The white assistant coach who is less qualified is in the conference room with the front office members. Not one individual in the front office questions his lateness and, in fact, treat him quite informally and friendly. They ask him if wants a cup of coffee and they chat about their personal lives for several minutes before even mentioning the topic of football. Once the interview starts 15 minutes later, the white candidate is tripping over his words often, but still has an air of confidence, almost as if he knows that no matter what he says, he’s getting the job. The owner and vice president of operations do not take notes or record what is said but rather sit back and loosely listen to what he has to say, smiling and giving approval to the struggling candidate.  Most of the front office members are nodding their heads to what the candidate is saying, but one, named Mr. Stevens, looks in disbelief. He knows that what is coming out of his mouth is just nonsense, and that this candidate would not be a successful NFL coach at all.
+
+#### Scene 3: [The white candidate leaves the room and Coach Thompson enters]
+The two candidates cross eyes, and the white candidate has a condescending look on his face, and rolls his eyes to the black candidate as he leaves the room. Coach Thompson ignores this and his confidence doesn’t waver.
+
+#### Scene 4: [Coach Thompson's Interview, perspective switches a couple times between Thompson and the lone supporter of him in the front office ]
+The interview is going well. The questions asked to him are noticeably harder, but he still answers them perfectly. The men in the front office look over with a plain face, but the one man nods his head in agreement. Coach Thompson notices the lackluster reception and has a single minor stutter. The men look over in disbelief. The rest of the interview goes well.
+
+#### Scene 5: Scene 1-4 provide context for Scene 5, where the discrimination is highlighted [The front office discusses who they should pick for the head coach position]
+When one of the front office members reads over the resume out loud, it is clear that the Coach Thompson is more qualified (more years in defense assistant position, better record, more all star players, fewest yards allowed in conference, most interceptions in division). When going over the interview notes, the men highlight whatever few strengths the other candidate had and breeze over the weaknesses. When switching to Coach Thompson, they barely mention how well he performed in the interview and don’t discuss his qualifications. Instead, they read very obscure stats which have little meaning like fumble to tackle ratio (which is something he has no control over, only the players do). They use the one stumble he had in the interview as evidence that he is unfit to be a head coach. This entire time, Mr. Stevens remains silent and simply looks on. Eventually he raises his voice, and gives his input. He gives his unbiased opinion and is shot down almost immediately. They say that Coach Thompson doesn’t have the leadership abilities that the white candidate has  [(Worst-kept secret among black NFL coaches is… )](https://www.denverpost.com/2017/09/11/nfl-black-coaches/) This is commonly used as the excuse for why this discrimination is unrelated to race.  
+The deliberation continues, but the result is the white assistant coach getting the job. Before the news is released officially, the front office member lets Coach Thompson of the decision.
+
+#### Storyboard
+![Storyboard 1.1](https://i.imgur.com/T2xlW6q.png)
+![Storyboard 1.2](https://i.imgur.com/hD8wUZZ.png)
+![Storyboard 1.3](https://i.imgur.com/Y8RaL5A.png)
+![Storyboard 1.4](https://i.imgur.com/aVwCOur.png)
+![Storyboard 1.5](https://i.imgur.com/f1DiZEI.png)
+![Storyboard 1.6](https://i.imgur.com/MaKHQ5r.png)
+![Storyboard 1.7](https://i.imgur.com/utPTzz6.png)
+
+#### Explanation
+The storyboard above incorporates a few perspectives, but really only is filmed from Coach Thompson’s perspective,  into the overall story. The first perspective is the minority coach himself, Coach Thompson. He has been a successful assistant coach for several years and has never had the opportunity to be a head coach. He has led his teams to Super Bowls throughout his career and has quite an extensive and unique resume through the variety of positions he has held in the past. He is on his way for a rare opportunity to interview for a head coaching position. The next perspective is the other candidate, who is a white man. He is not as qualified as Coach Thompson and seems unprepared for the interview. He arrives late to the interview but is still allowed to enter before Coach Thompson. This man clearly does not deserve the job but is getting treated better by the front office members and ultimately receives the job over Coach Thompson. The next perspective is the front office members who continue to be friendly with and biased towards the white coach despite his lack of qualifications. They are much more partial to the white man and do not treat Coach Thompson in the same manner. As a result, they have a biased perspective and are not equitable in their standards. The last perspective is Mr. Stevens, the lone front office member, who factors in the vast discrepancy between the two candidates. He clearly sees that what is going on is not acceptable and wants to treat both candidates equally. His opinions and thoughts, however, are ignored by the rest of the front office members as everyone else does not agree with what he has to say. 
+
+The major stakeholders in this story include a few different groups of people. First, there are front office members who ultimately have control over the issue of a lack of minority head coaches in the NFL. They are quite significant to the overall story as they ultimately decide who is hired for prominent positions within an organization. The next stakeholder is the assistant coaches, who are presented as candidates in this story. These coaches have been assistants for a while, and despite the varying degrees of past success, both are trying to elevate from their current positions. However, the demographics of these assistant coaches, ultimately is the reason for the differences in the ways they are treated and assessed for prominent positions. The final stakeholder is the players themselves. They have to have a less qualified coach because of the decisions made by people who aren’t even playing and who are clearly biased. This could lead to a worse outcome for the season than if Coach Thompson or even any other more qualified candidate was chosen.
+
+The ideas throughout this storyboard rapidly evolve. We start off by seeing a quite confident and ecstatic Coach Thompson who finally believes this will be his opportunity for a much deserved promotion. As the story progresses, however, he starts to notice the inequities that occur between the ways he is treated in the front office conference room and the ways another white male candidate is treated. Slowly, his once up-lifted mood, turns into despair and frustration.
+
+
+### Storyboard #2: Coach Thompson and his Family
+
+([Black Coaches' Different Outlooks on Life](https://www.nydailynews.com/sports/football/ny-sports-phillips-super-bowl-coaches-column-20190128-story.html ))
+
+#### [The perspective changes to Coach Thompson]
+He has the phone on speakerphone with his family and waits eagerly for the man to break the news. When the news is broken, the man looks disappointed but not surprised. His wife and daughter console him, and his face is on the verge of tears ,but he holds them in. 
+
+#### [Perspective switches to Coach Thompson’s daughter, Cami ]
+Cami sees the tears in her father’s eyes as he attempts to hide the anguish that comes with losing his dream job. She also watches as her mother consoles him, telling him that it’s not his fault and that the front office overlooked the best chance they had at winning. Cami leaves to go back to her room, but as she looks back, she sees her father’s acceptance of his fate and the defeat in his slumped shoulders. Her room is filled with NFL memorabilia and pictures of famous players. As she turns to close her door, we see a picture of Katie Sowers, a female and openly gay offensive assistant coach of the 49ers. Cami goes to her desk and looks at the dream board that she has up. On it are a bunch of sticky notes, each with a dream or goal. Two of the most prominent dreams are to play professional football (in the NFL or WFA, the Women’s Football Alliance) and become an NFL coach “just like Katie”. She takes down both these sticky notes, toying with them. The last shot we see is of Cami throwing away the sticky notes into the trash as she walks out. (Camera zooms into the sticky notes in the trash then fades to black).([Four Women Changing the Face of the NFL](https://www.cnbc.com/2018/09/28/meet-four-women-changing-the-face-of-nfl-coaching.html))
+
+
+#### Scene 6: [Perspective of minority coach at dinner with his family that night] 
+The coach watches as Cami walks sullenly into the room. He notices that something is off, but doesn’t want to pry. They all sit down to dinner and begin eating. Part of the way through, the coach asks Cami how she feels about tomorrow’s “big game”. It’s going to be a tough one against their rival team, the Stallions. The coach is stunned as Cami says that she isn’t excited and doesn’t want to go anymore. He asks her why, and she responds with a shrug and a “I just don’t”. He can tell that he’s not going to get anything else out of her. They finish their meal in silence. 
+
+#### Scene 7: [Perspective of minority coach as daughter is getting ready for bed]
+Speaking to his wife, the coach discusses how he is worried about how his not getting the promotion has affected their daughter. He worries that seeing his trials as a minority coach has made her less likely to strive to achieve her goals of playing professional football and becoming a coach. He declares that he is going to talk to her and walks out of the room. As he is opening the door, he looks down to see the trash can and the sticky notes within. He sees red for a moment (signaling his anger, not at his daughter but at the fact that his career was impacting his daughter’s dreams). He asks his daughter, who is sitting at her desk to come sit with him on the bed. He sits down slowly as she makes her way over to him. Sighing, he begins to speak.
+
+#### Scene 8: [Perspective of daughter in bedroom talking to father] 
+ 
+Her dad sits her down on the bed, sighs, and begins talking.
+
+Dad: “Why do you not want to play football anymore Cami? Earlier today you were talking about how much you loved it. What changed?”.
+ 
+Cami: “I don’t know, I just don’t want to play anymore.” 
+
+Dad: “Does this have to do with me not getting the job?”
+
+Cami: “Maybe”
+
+Dad: “I didn’t get a job this time, but it will happen eventually. And if it doesn’t, that doesn’t mean that you can’t do something you love. Why should you stop doing something just because I can’t do something completely different?
+
+Cami: “If you can’t get a job as a head coach, then what chance do I have at doing anything with football?”
+
+Dad: “Every situation is different kiddo. Why give up before you even get the chance to try?
+
+Cami: “But I’m scared dad. They’ve always treated me differently because I’m a girl. They think that they are better than me and that they have to play down just because I’m a girl and not a boy. I never get picked first, even though I know I’m better than everyone else and I work harder than everyone else to be better, just to be picked last. I’m so tired dad, I’m tired of being treated like I’m lesser just because of my gender. If it's this bad now, when I’m playing in middle school and in recreation leagues, how is it going to be when it's a job at stake? I’m going to work four times as hard as everyone else and still get passed up just because I’m a girl not because I’m not as good as them. You’re a man dad, and you’re still facing adversity. I’m a woman and a minority. How will I ever get a job as a coach when only 1.5% of the NFL’s coaching staff are women. I have no chance, so I might as well give up now.
+
+Dad: “Look Cami, I didn’t get a job, but does that mean I’m quitting coaching forever just because I was overlooked? No. I’m not going to let them get to me because the best way to show that I am strong and the best at my job is to not allow them to phase me. I may be beaten down again and again but I always have to get back up, and so do you. In football, if you get tackled to the ground, do you just lay there defeated? No, you get back up and get ready for the next play, knowing that you won’t be taken down as easily again. Life is unfair kiddo, but that doesn’t mean that we allow it to control us. We fight for what we want with every breath, and we keep fighting until we get it. If we give up, then it's us, not them, who stopped us from reaching our goal.”
+
+Cami: “I guess you’re right dad. I shouldn’t let them get to me when I haven’t even tried. I really want to be a coach and I shouldn’t let the possibility of failure stop me from trying at all. Thanks dad.”
+
+Dad: “Anytime. Now get some rest, you have a big game tomorrow.”
+
+The dad leaves the room after giving his daughter a smile, pride showing on every part of his face. Cami gets out of her bed, takes the sticky-notes out of the trash, and puts them back onto her dream board.
+
+#### Storyboard
+![Storyboard 2.1](https://i.imgur.com/7rUhQJP.png)
+![Storyboard 2.2](https://i.imgur.com/egsd325.png)
+![Storyboard 2.3](https://i.imgur.com/UfqfGnB.png)
+![Storyboard 2.4](https://i.imgur.com/4A9PT8A.png)
+![Storyboard 2.5](https://i.imgur.com/PImCdnc.png)
+![Storyboard 2.6](https://i.imgur.com/4jqyMxl.png)
+![Storyboard 2.7](https://i.imgur.com/DG9BYp6.png)
+![Storyboard 2.8](https://i.imgur.com/GxB8rTn.png)
+![Storyboard 2.9](https://i.imgur.com/winVumq.png)
+![Storyboard 2.10](https://i.imgur.com/Nd7vbjO.png)
+![Storyboard 2.11](https://i.imgur.com/wJHs2Hw.png)
+![Storyboard 2.12](https://i.imgur.com/Tew20CV.png)
+
+#### Explanation
+This storyboard also includes a variety of perspectives. In this case, however, the story is in terms of the personal side of Coach Thompson. This, therefore, includes himself, who is shown in a much different mood than the first storyboard. This time Coach Thompson is at home and becomes quite disappointed and frustrated upon hearing the news of not receiving a head coaching position once again. However, in this storyboard, we see the more personal side of Coach Thompson, one that is not all about high achieving resumes and accolades. We see his disappointment rapidly evolve as he pushes his disappointment aside in order to become a role model for his daughter, supporting her own personal dreams. Next, we have the perspective of Coach Thompson’s daughter, Cami. Cami is a girl who loves to play football and wants to ultimately play football professionally one day and eventually become a coach. She is the only girl on her football team and aspires to continue to prove people wrong. In this storyboard, she takes the news very badly and begins to feel a sense of hopelessness and frustration that her own personal dreams are shattered. She feels this way because she thinks that if her dad is not able to achieve his dream of being a head coach as a minority male, then she will have no chance as a minority female. She goes to extreme lengths to quit football and thinks about taking up more stereotypical female hobbies and activities. She ultimately learns that her father has not given up and will continue to persevere. She realizes that she cannot let individuals who discriminate win and uses a football metaphor to continue persevering. The last perspective we see is Coach Thompson’s wife, Mrs. Thompson, who remains calm throughout the entire story. She is a part of many critical moments in the story and serves as a person that Coach Thompson can gather his thoughts with and get himself in check. She calms down her husband and appears very rational and upbeat throughout the entire evening. We don’t really get to see how this is all affecting her, but she appears to be the rock in the family.
+
+The major stakeholders are assistant coaches and their families. In this story, we learn more of the personal component of an assistant coach. The countless number of interviews and anxiety that occurs based on the anxiety of whether their family member will receive the opportunity to be a head coach or not. We also see the emotional consequences that occur within a family during the struggle a minority assistant coach often has to endure when attempting to become a head coach. We see that many of these assistant coaches are role models for their children and thus they need to rein in their frustration and console their children by reminding them to continue to chase their dreams as they continue to chase their own.
+
+The ideas that are presented during this story once again rapidly evolve. The main focus of the story shifts from the disappointment of the news that Coach Thompson did not earn a head coaching position to his daughter’s reaction. The main focal point of the story becomes Cami’s personal dream and the idea that if her father, who is a male person of color, cannot achieve his dreams of becoming a head coach, then she, as a female person of color, has no chance. We start to see Coach Thompson shift his worry from being about his own personal endeavor to further supporting and being optimistic for his daughter, advocating for her to continue pursuing her dreams.
+
+
+### Competitive Audit
+We believe that the storyboard that revolves around the NFL front office members allows for the inequality that exists between the treatment of minority coaches and white coaches to be evident. This story allows our audience, NFL fans, to be able to have an inside look as to what occurs behind the scenes of their favorite teams. Oftentimes fans only pay attention to what occurs on the field but fail to spend time on what occurs behind the scenes. This may change the perspective of our audience in terms of actually knowing how NFL front office members handle the injustice that occurs. We believe that directly creating a story within a NFL team’s organization can allow us to first-hand tell the genuine problems of this controversy. This is because front office members essentially have the most control over alleviating the vast gap that exists in minority individuals as head coaches. Since they decide whom to hire, we want to bring more attention to the procedures within NFL front offices to our fans. Because our audience comes from a variety of backgrounds and perspectives, this storyboard provides varying sides of the story. This is because we have front office members who are both for and against the minority assistant coach, therefore presenting the justifications and reasoning behind why both sides make coaching hires. This allows our audience to hear the other side of the controversy, no matter their opinion on the matter. In saying this, however, this storyboard also helps to ensure that we do not remain stereotypical about certain stakeholders in our story. For instance, we ensured that we did not generalize every member within a NFL front office to be against hiring a minority coach. While the minority coach did not receive the head coach position, we acknowledged that a few individuals in the front office understood the injustice and attempted to speak out against it. We hope this can promote parallel behaviors towards our audience when they see similar injustices as a fan of the NFL. The second storyboard, where Coach Thompson is with his family, does not directly depict the injustice but rather portrays the consequences of it. Therefore, it might be hard for our audience to directly see what occurs within organizations, making it difficult for them to empathize with such specific occurrences. Likewise, this second storyboard does not allow the audience to create a comparison. Our first storyboard enables us to draw a comparison between the treatment of Coach Thompson and the other white male candidate. The second storyboard, however, merely depicts the perspectives of Coach Thompson and his family, and thus there is no direct injustice that can be seen. Therefore, our goal of bringing awareness of what occurs behind the scenes may not be fully achieved through this storyboard. Likewise, the second storyboard does not portray the direct evolution that occurs before and after the injustice a minority coach endures. 
+
+While the second storyboard does have some limitations, a major advantage of it is the depiction of the personal aspect of a minority coach. This is because many media sources only depict the injustice these individuals endure as a statistic or number, rather than appealing to emotion. As a result, the direct impact of these incidents is often unknown to NFL fans, or not given the attention and respect they deserve. Therefore, by presenting the personal story of Coach Thompson in relation to his family, we showed our audience of NFL fans how there are also other individuals who get impacted by these injustices, not merely the coaches themselves. We were able to portray that many of these coaches are role models to others such as their children, and thus their inability to progress can directly impact their children’s aspirations or view of themselves. This story therefore allows us to convey that minority assistant coaches are more than just individuals with qualified resumes who do not obtain equal opportunities. In short, we were able to portray a story that is quite unique and relatively unknown, as many fans do not genuinely know how a minority coach and their family reacts to the disappointment of being overlooked. More importantly, by depicting Cami’s reaction to the news, we were able to show the varying struggles that minority individuals endure in sports overall. While individuals like Coach Thompson face their repeated obstacles, it makes sense that someone like Cami would feel discouraged from pursuing their dreams. Since much of NFL fans consist of the younger generation, we wanted to convey to our audience the same sentiment that Coach Thompson tells his daughter: never to give up despite the various obstacles you encounter and don’t let others define what you can and cannot do. We believe that the first story does not offer as much sentimental value compared to the second story, which may make it more difficult for our audience to be captivated by the implications of the story. The second story highlights various effects that can occur from this conflict, both directly and indirect. Likewise, we feel that a larger part of our audience can empathize with the content of the second story such as people of color and women. 
+ 
+Ultimately, our group is currently leaning towards the second story, with the portrayal of the perspectives of Coach Thompson, his daughter, and his wife. We feel that this story appeals to emotion more clearly and can captivate our audience, bringing awareness for more equitable hiring practices within NFL organizations. In saying this, however, we hope to possibly make our second story more concise and be able to incorporate main ideas from our first story. This would allow us to create a clear cause and effect relationship, where we show certain inequitable tendencies within a NFL front office and then show the ramifications that occur within Coach Thompson’s household. This will then allow for our audience to learn more hidden information that is not available through media sources. In turn, we can bring attention to these unaware incidents and we hope to change the perceptions of our audience to bring along more equality and diversity within the NFL. 
+
+
+
