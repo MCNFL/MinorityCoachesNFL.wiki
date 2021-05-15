@@ -4,7 +4,7 @@ by Aayushya Agarwal, Peyton Moffatt, Aditya Sharma, and Kayla Levine
 
 ## Elevator Pitch
 
-Our story is about a minority assistant coach who gets passed on for head coaching vacancies while they watch other, maybe less qualified, assistant coaches get the jobs. Our story is for young adults interested in advocating for equitable hiring practices both inside and outside the NFL realm. After immersing in our experience, we hope our audience can take action and force the NFL to implement more profound policies surrounding diverse hiring practices. 
+Our VR experience is about a minority coach named Coach Thompson who gets passed on for head coaching vacancies for a less qualified assistant coach. The experience then follows his daughter, Cami, who has aspirations to become the first female NFL player. Our story is for young adults interested in advocating for equitable hiring practices both inside and outside the NFL realm. After immersing in our experience, we hope our audience can take action and force the NFL to implement more profound policies surrounding diverse hiring practices. 
 
 ***
 ## [Material Archive](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Material-Archive)
