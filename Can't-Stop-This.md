@@ -6,7 +6,8 @@ by Aayushya Agarwal, Peyton Moffatt, Aditya Sharma, and Kayla Levine
 
 Our story is about a minority assistant coach who gets passed on for head coaching vacancies while they watch other, maybe less qualified, assistant coaches get the jobs. Our story is for anyone who is willing to learn about what it’s like to be a minority coach in the NFL. We want the audience to have more of an open mind after viewing our experience and break out of assumptions they have regarding specific demographics. 
 
-
+***
+## 
 ***
 ## [Teamwork and Peer Review](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Collaboration-&-Teamwork-SP3)
 ### Team Objective
