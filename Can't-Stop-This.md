@@ -22,7 +22,7 @@ Our story is about a minority assistant coach who gets passed on for head coachi
 ***
 ## [Team Biographies](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Team-Biography)
 ***
-## [Teamwork and Peer Review](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Collaboration-&-Teamwork-SP3)
+## [Teamwork and Peer Review](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Teamwork-and-Peer-Review)
 ### Team Objective
 ### Individual Goals and Strengths
 ### Communication Norms
