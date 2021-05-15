@@ -18,7 +18,9 @@ Our story is about a minority assistant coach who gets passed on for head coachi
 ***
 ## [Mockups](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Mockups)
 ***
-## ![https://github.com/MCNFL/MinorityCoachesNFL/wiki/Story-Development](Story Development)
+## [Story Development](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Story-Development)
+***
+## [Team Biographies](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Team-Biography)
 ***
 ## [Teamwork and Peer Review](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Collaboration-&-Teamwork-SP3)
 ### Team Objective
