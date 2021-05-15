@@ -60,8 +60,5 @@ Our story is about a minority assistant coach who gets passed on for head coachi
 ## [Prototype SP3](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Prototype-SP3)
 ### Prototype
 ***
-## [Trailer SP3](https://github.com/MCNFL/MinorityCoachesNFL/wiki/Trailer-SP3)
-### Trailer
-***
 ## Product Handover Notes
 
